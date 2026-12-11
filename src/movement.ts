@@ -131,6 +131,19 @@ modify("shrug", "stand", {
   6: [154, 90],
 });
 modify("sway", "stand", { 0: [103, 39], 1: [104, 59], 2: [109, 99] });
+modify("footAhead", "stand", { 7: [126, 116], 8: [141, 141] });
+modify("trackBase", "stand", {
+  7: [129, 121],
+  8: [145, 146],
+  9: [100, 128],
+  10: [93, 155],
+});
+modify("cheeks", "trackBase", {
+  3: [99, 72],
+  4: [108, 49],
+  5: [141, 72],
+  6: [130, 49],
+});
 type Frame = { pose: string; dx: number; caption: string };
 function frame(token: string): Frame {
   const [id, dx = "0"] = token.split("@");
@@ -138,8 +151,8 @@ function frame(token: string): Frame {
 }
 // Each beat moves to the named pose, then holds it before advancing.
 const patterns: Record<string, string> = {
-  home: "stand guard guard stand",
-  mirror: "stand guard guard stand",
+  home: "stand footAhead trackBase trackBase trackBase stand",
+  mirror: "trackBase cheeks cheeks cheeks trackBase",
   one: "guard jab guard guard",
   echo: "guard guard jab guard",
   two: "guard cross guard guard",
@@ -208,6 +221,8 @@ const clips = Object.fromEntries(
   Object.entries(patterns).map(([id, s]) => [id, s.split(" ").map(frame)]),
 );
 const instructions: Record<string, string[]> = {
+  home: ["Ready", "Step", "Freeze", "Freeze", "Freeze", "Reset"],
+  mirror: ["Ready", "Hands to cheeks", "Hold", "Hold", "Relax"],
   signal: ["Listen", "Hold", "One", "Home", "Hold"],
   lights: ["Green", "Walk", "Walk", "Walk", "Red", "Freeze"],
   radio: ["Listen", "Hold", "One", "Home", "Listen", "Two", "Home"],
@@ -254,6 +269,9 @@ export function movement(id: string, time: number) {
   const caption = instructions[id]?.[index] || "";
   return (
     '<svg role="img" aria-label="Movement demonstration" viewBox="0 0 240 180"><ellipse cx="120" cy="154" rx="65" ry="4" fill="#37484a"/>' +
+    (["home", "mirror", "rails"].includes(id)
+      ? '<g fill="none" stroke="#83aca5" stroke-width="2"><path d="M80 162l25-32m27 27l25-32"/><ellipse cx="93" cy="155" rx="10" ry="4"/><ellipse cx="145" cy="146" rx="10" ry="4"/></g>'
+      : "") +
     (id === "wall"
       ? '<path d="M179 40v114" stroke="#c6d4d6" stroke-width="4"/>'
       : "") +

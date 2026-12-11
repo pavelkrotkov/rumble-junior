@@ -27,6 +27,8 @@ test("parent previews, completes and repeats a lesson; progress survives reload"
   await action(p, "next").click();
   while (!(await p.locator(".stage.bag").count()))
     await action(p, "next").click();
+  await expect(p.locator(".ribbon strong")).toHaveText("BESIDE THE BAG");
+  await expect(p.locator(".arena h1")).toHaveText("Step and freeze");
   await shot(p, "first-bag");
   expect(
     await p.evaluate(

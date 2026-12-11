@@ -143,6 +143,14 @@
                 "exercise": {
                   "type": "string",
                   "minLength": 1
+                },
+                "turn": {
+                  "enum": [
+                    "Watch Dad",
+                    "Your turn",
+                    "Reset and try",
+                    "Teach Dad"
+                  ]
                 }
               },
               "required": [

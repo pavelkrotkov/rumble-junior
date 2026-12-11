@@ -42,13 +42,42 @@
     {
       "type": "practice",
       "seconds": 66,
-      "exercise": "home"
+      "exercise": "home",
+      "substeps": [
+        {
+          "seconds": 16,
+          "cue": "Watch Dad put one foot on each track.",
+          "turn": "Watch Dad"
+        },
+        {
+          "seconds": 50,
+          "cue": "Your turn. Step onto the tracks and freeze.",
+          "turn": "Your turn"
+        }
+      ]
     },
     {
       "type": "practice",
       "seconds": 60,
       "exercise": "home",
-      "reps": 3
+      "reps": 3,
+      "substeps": [
+        {
+          "seconds": 20,
+          "cue": "Try one. Find your tracks and freeze.",
+          "turn": "Your turn"
+        },
+        {
+          "seconds": 20,
+          "cue": "Step off. Can you find your tracks again?",
+          "turn": "Reset and try"
+        },
+        {
+          "seconds": 20,
+          "cue": "Now you lead. Dad copies your finish.",
+          "turn": "Teach Dad"
+        }
+      ]
     },
     {
       "type": "transition",

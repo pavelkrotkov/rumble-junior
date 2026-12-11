@@ -22,6 +22,8 @@ test("phone controls the independent TV including preview, workouts, notes and r
     await phone.getByRole("button", { name: "Pair", exact: true }).click();
     const control = (k: string) => phone.locator('[data-remote="' + k + '"]');
     await control("preview-W01-S01").click();
+    await expect(phone.locator("#remote-cue")).toContainText("Build a stance");
+    await expect(phone.locator("#pair-form")).toBeHidden();
     await control("round").selectOption("45");
     await expect(tv.locator("#round")).toHaveValue("45");
     await expect(phone.locator("#soundtrack")).toHaveAttribute(
@@ -44,6 +46,9 @@ test("phone controls the independent TV including preview, workouts, notes and r
     await expect(control("prev")).toBeVisible();
     await control("prev").click();
     await expect(tv.locator(".arena h1")).toHaveText("Two rails");
+    await expect(phone.locator("#remote-heading")).toContainText("Two rails");
+    await expect(phone.locator("#remote-next")).toContainText("Soft stamps");
+    await expect(control("restart")).toBeHidden();
     await phone.screenshot({ path: "docs/screenshots/iphone-remote.png" });
     await tv.clock.install();
     await tv.clock.fastForward(181000);
@@ -53,6 +58,7 @@ test("phone controls the independent TV including preview, workouts, notes and r
     await expect(tv.locator(".practice")).toBeVisible();
     await tv.clock.fastForward(3600000);
     await expect(control("note")).toBeVisible();
+    await expect(phone.locator("#remote-cue")).toContainText("staggered base");
     await control("note").fill("Steady landing");
     await control("note").blur();
     await expect(tv.locator("#note")).toHaveValue("Steady landing");

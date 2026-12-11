@@ -10,6 +10,8 @@ type Snapshot = {
   type: "state";
   context: string;
   heading: string;
+  station: string;
+  next: string;
   time: string;
   cue: string;
   items: Item[];
@@ -25,7 +27,14 @@ function fieldKey(field: Field) {
 }
 export function enableDisplay(
   root: HTMLElement,
-  info: () => { context: string; title: string; playlist: string },
+  info: () => {
+    context: string;
+    title: string;
+    playlist: string;
+    station: string;
+    next: string;
+    coaching: string;
+  },
   onCode: (code: string) => void,
 ) {
   let socket: WebSocket,
@@ -85,8 +94,10 @@ export function enableDisplay(
         type: "state",
         context: i.context,
         heading: i.title,
+        station: i.station,
+        next: i.next,
         time: root.querySelector("#time")?.textContent || "",
-        cue: root.querySelector("#cue")?.textContent || "",
+        cue: root.querySelector("#cue")?.textContent || i.coaching,
         playlist: i.playlist,
         items: [...items().values()].map((v) => v.item),
       };
@@ -147,7 +158,7 @@ export function enableDisplay(
 }
 export function phone(root: HTMLElement) {
   root.innerHTML =
-    '<section class="shell handset"><small>RUMBLE JUNIOR</small><h1>Studio remote</h1><form id="pair-form"><label>Code on TV <input maxlength="8" required autocomplete="off" autocapitalize="characters" id="pair-code"></label><button>Pair</button></form><p id="connection" role="status"></p><div id="remote-panel" hidden><h2 id="remote-heading"></h2><strong id="remote-time"></strong><p id="remote-cue"></p><p><a id="soundtrack" target="_blank" rel="noopener">Open playlist in TIDAL ↗</a></p><div id="remote-controls"></div></div></section>';
+    '<section class="shell handset"><small>RUMBLE JUNIOR</small><h1>Studio remote</h1><form id="pair-form"><label>Code on TV <input maxlength="8" required autocomplete="off" autocapitalize="characters" id="pair-code"></label><button>Pair</button></form><p id="connection" role="status"></p><div id="remote-panel" hidden><small id="remote-station"></small><h2 id="remote-heading"></h2><strong id="remote-time"></strong><p id="remote-cue"></p><p id="remote-next"></p><p><a id="soundtrack" target="_blank" rel="noopener">Open playlist in TIDAL ↗</a></p><div id="remote-controls"></div></div></section>';
   const get = (id: string) => document.getElementById(id)!;
   const field = get("pair-code") as HTMLInputElement;
   field.value = (
@@ -166,6 +177,8 @@ export function phone(root: HTMLElement) {
   function render(s: Snapshot) {
     get("remote-panel").hidden = false;
     get("remote-heading").textContent = s.heading;
+    get("remote-station").textContent = s.station;
+    get("remote-next").textContent = s.next;
     get("remote-time").textContent = s.time;
     get("remote-cue").textContent = s.cue;
     const link = get("soundtrack") as HTMLAnchorElement;
@@ -178,13 +191,19 @@ export function phone(root: HTMLElement) {
     context = s.context;
     const box = get("remote-controls");
     box.replaceChildren();
+    const more = document.createElement("details");
+    const summary = document.createElement("summary");
+    summary.textContent = "More controls";
+    more.append(summary);
     for (const item of s.items) {
       if (item.kind === "button") {
         const b = document.createElement("button");
         b.textContent = item.title;
         b.dataset.remote = item.key;
         b.onclick = () => post(item.key, item.title);
-        box.append(b);
+        if (item.key === "pause") b.className = "primary";
+        if (["exit", "restart"].includes(item.key)) more.append(b);
+        else box.append(b);
         continue;
       }
       const label = document.createElement("label");
@@ -214,6 +233,7 @@ export function phone(root: HTMLElement) {
       label.append(f);
       box.append(label);
     }
+    if (more.childElementCount > 1) box.append(more);
   }
   function join() {
     const code = field.value.trim().toUpperCase();
@@ -237,10 +257,12 @@ export function phone(root: HTMLElement) {
       if (m.type === "joined") {
         sessionStorage.setItem("studioCode", code);
         get("connection").textContent = "TV connected";
+        get("pair-form").hidden = true;
       }
       if (m.type === "state") render(m);
       if (m.type === "unavailable") {
         retry = false;
+        get("pair-form").hidden = false;
         get("connection").textContent =
           "Read the current code from the TV and pair again.";
         get("remote-panel").hidden = true;
@@ -251,6 +273,7 @@ export function phone(root: HTMLElement) {
       if (id !== attempt || !retry) return;
       get("remote-panel").hidden = true;
       get("connection").textContent = "TV disconnected";
+      get("pair-form").hidden = false;
       if (e.reason !== "replaced")
         setTimeout(() => {
           if (id === attempt) join();

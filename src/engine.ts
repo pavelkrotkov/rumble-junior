@@ -5,7 +5,12 @@ export interface Step {
   video?: string;
   reps?: number;
   cue?: string;
-  substeps?: { seconds: number; cue: string; exercise?: string }[];
+  substeps?: {
+    seconds: number;
+    cue: string;
+    turn?: string;
+    exercise?: string;
+  }[];
 }
 export class Clock {
   steps: Step[];

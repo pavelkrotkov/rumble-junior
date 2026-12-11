@@ -444,6 +444,17 @@ function ping(frequency = 640) {
   o.start();
   o.stop(sound.currentTime + 0.18);
 }
+function upcomingMove() {
+  const next = clock.steps
+    .slice(clock.index + 1)
+    .find((s) => s.exercise || s.type === "assessment");
+  return next ? next.type.toUpperCase() + " · " + label(next) : "Review";
+}
+function stationCue(id: string | undefined) {
+  if (id === "home") return "Beside the bag · feet only";
+  if (id === "mirror") return "Beside the bag · hands home";
+  return "";
+}
 let renderedExercise: string | undefined;
 function draw() {
   media?.destroy();
@@ -487,23 +498,34 @@ function draw() {
     '">' +
     header() +
     '<div class="ribbon"><strong>' +
-    s.type.toUpperCase() +
+    (s.type === "bag" && stationCue(e?.id)
+      ? "BESIDE THE BAG"
+      : s.type.toUpperCase()) +
     "</strong><span>" +
     (idx < 0 ? selected.id : "ROUND " + (idx + 1) + " / " + work.length) +
     "</span><span>" +
     esc(selected.title) +
-    '</span></div><div class="arena"><div><small>' +
+    '</span></div><div class="arena"><div><small id="stage-mode">' +
     esc(
       s.type === "video"
-        ? "WATCH TOGETHER"
-        : s.exercise && e?.category === "bag"
-          ? nums && /[3456]/.test(nums)
-            ? "AIR PRACTICE"
-            : "BAG OR AIR"
-          : "MOVE TOGETHER",
+        ? "WATCH THE FILM"
+        : stationCue(e?.id) ||
+            (s.exercise && e?.category === "bag"
+              ? nums && /[3456]/.test(nums)
+                ? "AIR PRACTICE"
+                : "BAG OR AIR"
+              : "MOVE TOGETHER"),
     ) +
     "</small><h1>" +
-    esc(nums || e?.name || label(s)) +
+    esc(
+      nums ||
+        (e?.id === "home"
+          ? "Step and freeze"
+          : e?.id === "mirror"
+            ? "Hands to cheeks"
+            : e?.name) ||
+        label(s),
+    ) +
     "</h1>" +
     (nums ? "<h2>" + esc(names || label(s)) + "</h2>" : "") +
     '<p id="cue"></p></div><div class="visual" id="visual">' +
@@ -513,7 +535,7 @@ function draw() {
         ? movement(e.id, clock.offset)
         : '<img src="' + "/cards/recovery.svg" + '" alt="">') +
     '</div><div class="dial"><small>REMAINING</small><strong id="time"></strong></div></div><div class="track"><div id="progress"></div></div><div class="next"><span>UP NEXT</span> ' +
-    esc(label(clock.steps[clock.index + 1])) +
+    esc(upcomingMove()) +
     ' <small id="total"></small></div><nav>' +
     button("prev", "← Back") +
     button("pause", "Pause", "primary") +
@@ -568,9 +590,16 @@ function update() {
   $("progress").style.width = (clock.elapsed / clock.total) * 100 + "%";
   const cue =
     level === "easier" ? e?.easier : level === "harder" ? e?.harder : null;
+  if (clock.substep?.turn) $("stage-mode").textContent = clock.substep.turn;
   $("cue").textContent =
-    (s.reps ? "Up to " + s.reps + " relaxed tries. " : "") +
-    (cue || clock.cue || e?.instructions || s.cue || "");
+    s.type === "video"
+      ? s.video && film[s.video].kind === "youtube"
+        ? "Watch the coach’s movement."
+        : "Watch first. Copy when the film says Your turn."
+      : (s.reps ? "Up to " + s.reps + " relaxed tries. " : "") +
+        (clock.substep?.turn
+          ? clock.cue
+          : cue || clock.cue || e?.instructions || s.cue || "");
   root.querySelector('[data-action="pause"]')!.textContent = clock.running
     ? "Pause"
     : "Resume";
@@ -785,6 +814,17 @@ function pairDisplay() {
             " · " +
             (root.querySelector(".arena h1")?.textContent || "")
           : root.querySelector("h1")?.textContent || "Studio",
+      station:
+        view === "workout"
+          ? root.querySelector(".ribbon strong")?.textContent || ""
+          : "",
+      next: view === "workout" ? "Next · " + upcomingMove() : "",
+      coaching:
+        view === "preview"
+          ? selected.objective + " Look for: " + selected.assessment
+          : view === "summary" && root.querySelector("#note")
+            ? selected.assessment
+            : "",
       playlist: music[selected.music].playlistUrl,
     }),
     (code) => {

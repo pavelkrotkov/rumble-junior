@@ -16,3 +16,7 @@
 Browser tests cover the first and a later lesson, native fullscreen, pause/resume, skip/replay paths, restart, adjusted timings, failed local and remote video, a blocked-internet workout, saved and repeated sessions, declined advanced skills, and all 24 local films. Automated time advances replace a real child's workout. Screenshots are in docs/screenshots.
 
 Remaining field checks are a supervised child's trial, the actual TV/remote and HDMI audio routing, the household's authenticated TIDAL player and listening balance, and human suitability review of optional external clips. The written rules and a passing validator cannot grade a child's technique. The sampled adult Rumble videos have incomplete sequence evidence.
+
+## Wireless and persona-review revision
+
+Sixteen unit/validation tests and eight integration tests now cover the 64 animation sequences, links-only manifest, TV/phone pairing, reconnect, remote settings, pause and animated resume, exercise navigation, parent coaching context, note entry and saving. The phone-sized browser test uses a second independent browser context. See [persona findings and changes](parent-child-review.md) and [wireless setup](wireless.md). Actual Samsung/iPhone behavior and the household audio route still require a physical trial.
