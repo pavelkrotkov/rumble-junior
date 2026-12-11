@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "id": "W03-S02",
+  "title": "The double dot",
+  "week": 3,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Keep two lead taps separate before adding a rear tap.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "travel"
+  ],
+  "review": [
+    "jab",
+    "pair",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Both lead taps return before the rear hand moves.",
+  "coach": "Wait for the word. Ask the child to choose another try or a break.",
+  "easier": "Copy the parent slowly.",
+  "harder": "Take turns calling.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "gate"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "echo",
+      "video": "studio-W03-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "echo"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "echo",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "double",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Touch the same spot twice with the lead glove, returning between taps."
+        },
+        {
+          "seconds": 30,
+          "cue": "Show home twice."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bear"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "echo",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Parent says one. Answer with one light tap after the call ends."
+        },
+        {
+          "seconds": 30,
+          "cue": "Wait for the word."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "reverse"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "three",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Place two separate jabs and one rear straight in the air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Give each hand time to return."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "split",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Jab, hold your balance, cross, reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the pause still."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bird"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "dots"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Both lead taps return before the rear hand moves."
+    }
+  ]
+}

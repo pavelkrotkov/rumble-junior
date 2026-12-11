@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "id": "W03-S01",
+  "title": "Out and home",
+  "week": 3,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Step forward and back while keeping the stance gap.",
+  "introduces": [
+    "travel"
+  ],
+  "prerequisites": [
+    "base",
+    "guard",
+    "jab"
+  ],
+  "review": [
+    "guard",
+    "jab"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Nearest foot leads in both directions.",
+  "coach": "Feet finish before the glove starts. Ask the child to choose another try or a break.",
+  "easier": "Stand still.",
+  "harder": "Choose forward or backward.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "bridge"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "stamps"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "walk",
+      "video": "studio-W03-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "walk"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "walk",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "mirror",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Face the same way and copy Dad’s ready shape."
+        },
+        {
+          "seconds": 30,
+          "cue": "Let your shoulders soften."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "lanes"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "walk",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Take a step, park both feet and trace one jab."
+        },
+        {
+          "seconds": 30,
+          "cue": "Feet finish before the glove starts."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "reverse"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "gate"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "walk",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Take a step, park both feet and trace one jab."
+        },
+        {
+          "seconds": 30,
+          "cue": "Feet finish before the glove starts."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "shadow"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "lights"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Nearest foot leads in both directions."
+    }
+  ]
+}

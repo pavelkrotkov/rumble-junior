@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "id": "W02-S02",
+  "title": "Two beats, one pause",
+  "week": 2,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Connect two familiar hands on separate beats.",
+  "introduces": [
+    "pair"
+  ],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "jab"
+  ],
+  "review": [
+    "jab"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can show one then two and hold a balanced finish.",
+  "coach": "Keep the pause still. Ask the child to choose another try or a break.",
+  "easier": "Use only the jab.",
+  "harder": "Shorten the pause.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "clock"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "split",
+      "video": "studio-W02-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "split"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "split",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crab"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "split",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Jab, hold your balance, cross, reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the pause still."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "squat"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "pair",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Place one light jab and one cross, then pause."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish with both gloves home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "wall"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "split",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Jab, hold your balance, cross, reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the pause still."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "music"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can show one then two and hold a balanced finish."
+    }
+  ]
+}

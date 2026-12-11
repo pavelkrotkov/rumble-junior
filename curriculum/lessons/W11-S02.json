@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "id": "W11-S02",
+  "title": "Run the radio",
+  "week": 11,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Create a short cue sequence that Dad can follow.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "choice",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "reset",
+    "side",
+    "slip",
+    "travel"
+  ],
+  "review": [
+    "choice",
+    "reset",
+    "side",
+    "slip",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can give one cue, wait for an answer and give the next.",
+  "coach": "Tell Dad the plan first. Ask the child to choose another try or a break.",
+  "easier": "One shape only.",
+  "harder": "Choose a new route next time.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "bridge"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "compass"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "route",
+      "video": "studio-W11-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "route"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "route",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "signal",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "One finger means a jab in air. An open palm means stand still."
+        },
+        {
+          "seconds": 30,
+          "cue": "Listen before you move."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "map"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "route",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Choose a straight pair or a single jab, then move one step."
+        },
+        {
+          "seconds": 30,
+          "cue": "Tell Dad the plan first."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "shadow"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "tilt",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide your nose just past an imaginary window edge and return to centre."
+        },
+        {
+          "seconds": 30,
+          "cue": "Eyes on the same spot."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bird"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "signal",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "One finger means a jab in air. An open palm means stand still."
+        },
+        {
+          "seconds": 30,
+          "cue": "Listen before you move."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "heel"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "radio"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can give one cue, wait for an answer and give the next."
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "id": "W06-S01",
+  "title": "Mirror the arc",
+  "week": 6,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Make a small rear-side arc with the lead hand resting at home.",
+  "introduces": [
+    "rearhook"
+  ],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "side",
+    "travel"
+  ],
+  "review": [
+    "hook"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can finish a rear arc without stepping to catch balance.",
+  "coach": "Keep your lead glove home. Ask the child to choose another try or a break.",
+  "easier": "Turn without arm motion.",
+  "harder": "Alternate one arc from each side.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "bridge"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "reararc",
+      "video": "studio-W06-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "reararc"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "reararc",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "arc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small lead-side hook in air and return."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish looking forward."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "hinge"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "reararc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Draw a compact rear hook in air and freeze in balance."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep your lead glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "heel"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "reararc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Draw a compact rear hook in air and freeze in balance."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep your lead glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "wall"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "blend",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Draw a lead arc, reset, then a rear arc in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Stand tall after each shape."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bird"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "music"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can finish a rear arc without stepping to catch balance."
+    }
+  ]
+}

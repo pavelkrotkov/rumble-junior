@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "id": "W12-S02",
+  "title": "Home studio showcase",
+  "week": 12,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Choose a favourite route, teach it and reflect on progress.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "choice",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "reset",
+    "teach",
+    "travel"
+  ],
+  "review": [
+    "choice",
+    "jab",
+    "reset",
+    "teach",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can compare today's favourite movement with the first lesson.",
+  "coach": "Tell Dad the plan first. Ask the child to choose another try or a break.",
+  "easier": "One shape only.",
+  "harder": "Choose a new route next time.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "clock"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "shadow"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "route",
+      "video": "studio-W12-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "route"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "route",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "map"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "route",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Choose a straight pair or a single jab, then move one step."
+        },
+        {
+          "seconds": 30,
+          "cue": "Tell Dad the plan first."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "frog"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "coach",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Teach Dad one familiar glove shape beside the bag."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can you describe the finish?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "hinge"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "signal",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "One finger means a jab in air. An open palm means stand still."
+        },
+        {
+          "seconds": 30,
+          "cue": "Listen before you move."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "reach"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "gallery"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can compare today's favourite movement with the first lesson."
+    }
+  ]
+}

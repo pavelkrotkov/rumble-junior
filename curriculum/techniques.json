@@ -1,0 +1,124 @@
+[
+  {
+    "id": "base",
+    "title": "Find two steady rails",
+    "prerequisites": [],
+    "cue": "Place one foot on each imaginary rail and stand comfortably staggered."
+  },
+  {
+    "id": "guard",
+    "title": "Home for your hands",
+    "prerequisites": [
+      "base"
+    ],
+    "cue": "Float both hands beside the cheeks with relaxed shoulders."
+  },
+  {
+    "id": "jab",
+    "title": "1 · Jab",
+    "prerequisites": [
+      "guard"
+    ],
+    "cue": "Reach the lead glove straight toward an imaginary dot. Bring it home."
+  },
+  {
+    "id": "cross",
+    "title": "2 · Cross",
+    "prerequisites": [
+      "jab"
+    ],
+    "cue": "Let the rear hip and shoulder turn together. Return the rear glove and settle."
+  },
+  {
+    "id": "pair",
+    "title": "Connect two beats",
+    "prerequisites": [
+      "cross"
+    ],
+    "cue": "Say one, two. Let each glove come back on its own beat."
+  },
+  {
+    "id": "travel",
+    "title": "Travel on rails",
+    "prerequisites": [
+      "base"
+    ],
+    "cue": "Move the foot nearest the direction first. The other foot restores the gap."
+  },
+  {
+    "id": "side",
+    "title": "Move sideways",
+    "prerequisites": [
+      "travel"
+    ],
+    "cue": "Slide one small step to the side, then gather the trailing foot."
+  },
+  {
+    "id": "hook",
+    "title": "3 · Lead hook",
+    "prerequisites": [
+      "pair",
+      "side"
+    ],
+    "cue": "In the air, trace a small level arc with the lead arm bent. Turn gently through the feet."
+  },
+  {
+    "id": "rearhook",
+    "title": "4 · Rear hook",
+    "prerequisites": [
+      "hook"
+    ],
+    "cue": "Mirror the compact arc from the rear side. Keep the other glove at home."
+  },
+  {
+    "id": "slip",
+    "title": "Small sideways shift",
+    "prerequisites": [
+      "side",
+      "guard"
+    ],
+    "cue": "From steady feet, shift the nose a little sideways. Eyes stay level."
+  },
+  {
+    "id": "reset",
+    "title": "Move then settle",
+    "prerequisites": [
+      "pair",
+      "travel"
+    ],
+    "cue": "Finish the hand pattern, recover guard, then take a separate step."
+  },
+  {
+    "id": "upper",
+    "title": "5 · Lead uppercut",
+    "prerequisites": [
+      "reset",
+      "hook"
+    ],
+    "cue": "In the air, trace a short rising curve with the lead glove starting near the ribs."
+  },
+  {
+    "id": "rearupper",
+    "title": "6 · Rear uppercut",
+    "prerequisites": [
+      "upper"
+    ],
+    "cue": "Repeat the small rising curve on the rear side. Stop comfortably and recover."
+  },
+  {
+    "id": "choice",
+    "title": "Choose on a cue",
+    "prerequisites": [
+      "reset"
+    ],
+    "cue": "Listen for the whole call before deciding to move or stay."
+  },
+  {
+    "id": "teach",
+    "title": "Lead the session",
+    "prerequisites": [
+      "choice"
+    ],
+    "cue": "Explain one familiar action, demonstrate it, then ask the parent to copy."
+  }
+]

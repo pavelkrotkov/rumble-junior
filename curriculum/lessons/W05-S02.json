@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "id": "W05-S02",
+  "title": "Three shapes",
+  "week": 5,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Identify where the arc belongs in a slow three-shape phrase.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "side",
+    "travel"
+  ],
+  "review": [
+    "hook",
+    "pair",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can name and show the third shape on request.",
+  "coach": "Keep the pause still. Ask the child to choose another try or a break.",
+  "easier": "Use only the jab.",
+  "harder": "Shorten the pause.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "clock"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "lanes"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "split",
+      "video": "studio-W05-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "split"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "split",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "arc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small lead-side hook in air and return."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish looking forward."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "star"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "split",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Jab, hold your balance, cross, reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the pause still."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "trio",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "In air trace jab, cross, lead hook, with a pause between shapes."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the arc small."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crab"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "trio",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "In air trace jab, cross, lead hook, with a pause between shapes."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the arc small."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "shadow"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "echoes"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can name and show the third shape on request."
+    }
+  ]
+}

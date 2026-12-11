@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "W08-S02",
+  "title": "Plan your exit",
+  "week": 8,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Choose a step and return to a useful base.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "reset",
+    "side",
+    "travel"
+  ],
+  "review": [
+    "jab",
+    "reset",
+    "side",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can describe the chosen route and finish in stance.",
+  "coach": "Tell Dad the plan first. Ask the child to choose another try or a break.",
+  "easier": "One shape only.",
+  "harder": "Choose a new route next time.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "islands"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "switchback"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "route",
+      "video": "studio-W08-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "route"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "route",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "exit",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a straight pair, settle, step back and rebuild your guard."
+        },
+        {
+          "seconds": 30,
+          "cue": "Hands first, then feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "shadow"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "route",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Choose a straight pair or a single jab, then move one step."
+        },
+        {
+          "seconds": 30,
+          "cue": "Tell Dad the plan first."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "compass"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "edge",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide sideways beside the bag, stop, then jab in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep a lane between your feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "hinge"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "route",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Choose a straight pair or a single jab, then move one step."
+        },
+        {
+          "seconds": 30,
+          "cue": "Tell Dad the plan first."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "heel"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "fork"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can describe the chosen route and finish in stance."
+    }
+  ]
+}

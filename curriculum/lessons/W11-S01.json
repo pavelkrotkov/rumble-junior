@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "W11-S01",
+  "title": "Wait for the signal",
+  "week": 11,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Listen to a complete cue and sometimes choose stillness.",
+  "introduces": [
+    "choice"
+  ],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "reset",
+    "travel"
+  ],
+  "review": [
+    "jab",
+    "pair",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can wait through a quiet cue without starting early.",
+  "coach": "Listen before you move. Ask the child to choose another try or a break.",
+  "easier": "Use a spoken call.",
+  "harder": "Switch who calls.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "stamps"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "signal",
+      "video": "studio-W11-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "signal"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "signal",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "echo",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Parent says one. Answer with one light tap after the call ends."
+        },
+        {
+          "seconds": 30,
+          "cue": "Wait for the word."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "map"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "signal",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "One finger means a jab in air. An open palm means stand still."
+        },
+        {
+          "seconds": 30,
+          "cue": "Listen before you move."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "pair",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Place one light jab and one cross, then pause."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish with both gloves home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "clock"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "signal",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "One finger means a jab in air. An open palm means stand still."
+        },
+        {
+          "seconds": 30,
+          "cue": "Listen before you move."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "gate"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "radio"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can wait through a quiet cue without starting early."
+    }
+  ]
+}

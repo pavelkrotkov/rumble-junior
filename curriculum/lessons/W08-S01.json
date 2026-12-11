@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "id": "W08-S01",
+  "title": "Park, tap, travel",
+  "week": 8,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Separate a hand pattern from a recovery step.",
+  "introduces": [
+    "reset"
+  ],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "travel"
+  ],
+  "review": [
+    "jab",
+    "pair",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Gloves return before the first foot leaves.",
+  "coach": "Hands first, then feet. Ask the child to choose another try or a break.",
+  "easier": "One tap then stop.",
+  "harder": "Choose the step direction.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "lanes"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "reverse"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "exit",
+      "video": "studio-W08-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "exit"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "exit",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "pair",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Place one light jab and one cross, then pause."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish with both gloves home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "gate"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "exit",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a straight pair, settle, step back and rebuild your guard."
+        },
+        {
+          "seconds": 30,
+          "cue": "Hands first, then feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "walk",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Take a step, park both feet and trace one jab."
+        },
+        {
+          "seconds": 30,
+          "cue": "Feet finish before the glove starts."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bird"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "exit",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a straight pair, settle, step back and rebuild your guard."
+        },
+        {
+          "seconds": 30,
+          "cue": "Hands first, then feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "squat"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "fork"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Gloves return before the first foot leaves."
+    }
+  ]
+}

@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "home",
+    "name": "Home base",
+    "category": "bag",
+    "prerequisites": [
+      "base"
+    ],
+    "instructions": "Beside the bag, step onto two imaginary rails and freeze.",
+    "objective": "Can you stand quietly?",
+    "parentCue": "Can you stand quietly?",
+    "easier": "Stand wider.",
+    "harder": "Step away and rebuild.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg"
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror guard",
+    "category": "bag",
+    "prerequisites": [
+      "guard"
+    ],
+    "instructions": "Face the same way and copy Dad’s ready shape.",
+    "objective": "Let your shoulders soften.",
+    "parentCue": "Let your shoulders soften.",
+    "easier": "Place one glove at a time.",
+    "harder": "Build the shape with eyes forward.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg"
+  },
+  {
+    "id": "one",
+    "name": "Single dot",
+    "category": "bag",
+    "prerequisites": [
+      "jab"
+    ],
+    "instructions": "Tap one imaginary dot with the lead glove, then reset.",
+    "objective": "Bring the glove home.",
+    "parentCue": "Bring the glove home.",
+    "easier": "Trace it in air.",
+    "harder": "Choose a new dot.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1
+    ]
+  },
+  {
+    "id": "echo",
+    "name": "Jab echo",
+    "category": "bag",
+    "prerequisites": [
+      "jab"
+    ],
+    "instructions": "Parent says one. Answer with one light tap after the call ends.",
+    "objective": "Wait for the word.",
+    "parentCue": "Wait for the word.",
+    "easier": "Copy the parent slowly.",
+    "harder": "Take turns calling.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1
+    ]
+  },
+  {
+    "id": "two",
+    "name": "Rear-hand ribbon",
+    "category": "bag",
+    "prerequisites": [
+      "cross"
+    ],
+    "instructions": "Turn gently on the rear foot and trace a straight line in air.",
+    "objective": "Can both feet support the finish?",
+    "parentCue": "Can both feet support the finish?",
+    "easier": "Practise just the turn.",
+    "harder": "Add a quiet bag touch.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      2
+    ]
+  },
+  {
+    "id": "pair",
+    "name": "Two-beat taps",
+    "category": "bag",
+    "prerequisites": [
+      "pair"
+    ],
+    "instructions": "Place one light jab and one cross, then pause.",
+    "objective": "Finish with both gloves home.",
+    "parentCue": "Finish with both gloves home.",
+    "easier": "Separate the two beats.",
+    "harder": "Say the numbers yourself.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "split",
+    "name": "Split the pair",
+    "category": "bag",
+    "prerequisites": [
+      "pair"
+    ],
+    "instructions": "Jab, hold your balance, cross, reset.",
+    "objective": "Keep the pause still.",
+    "parentCue": "Keep the pause still.",
+    "easier": "Use only the jab.",
+    "harder": "Shorten the pause.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "double",
+    "name": "Double dot",
+    "category": "bag",
+    "prerequisites": [
+      "jab"
+    ],
+    "instructions": "Touch the same spot twice with the lead glove, returning between taps.",
+    "objective": "Show home twice.",
+    "parentCue": "Show home twice.",
+    "easier": "Tap once.",
+    "harder": "Move to a second dot.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "three",
+    "name": "Double and finish",
+    "category": "bag",
+    "prerequisites": [
+      "pair"
+    ],
+    "instructions": "Place two separate jabs and one rear straight in the air.",
+    "objective": "Give each hand time to return.",
+    "parentCue": "Give each hand time to return.",
+    "easier": "Say the rhythm first.",
+    "harder": "Try it lightly on the still bag.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "walk",
+    "name": "Park then jab",
+    "category": "bag",
+    "prerequisites": [
+      "jab",
+      "travel"
+    ],
+    "instructions": "Take a step, park both feet and trace one jab.",
+    "objective": "Feet finish before the glove starts.",
+    "parentCue": "Feet finish before the glove starts.",
+    "easier": "Stand still.",
+    "harder": "Choose forward or backward.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1
+    ]
+  },
+  {
+    "id": "edge",
+    "name": "Side post",
+    "category": "bag",
+    "prerequisites": [
+      "jab",
+      "side"
+    ],
+    "instructions": "Slide sideways beside the bag, stop, then jab in air.",
+    "objective": "Keep a lane between your feet.",
+    "parentCue": "Keep a lane between your feet.",
+    "easier": "Separate step and jab with a breath.",
+    "harder": "Change direction.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1
+    ]
+  },
+  {
+    "id": "arc",
+    "name": "Paint a crescent",
+    "category": "bag",
+    "prerequisites": [
+      "hook"
+    ],
+    "instructions": "Trace a small lead-side hook in air and return.",
+    "objective": "Finish looking forward.",
+    "parentCue": "Finish looking forward.",
+    "easier": "Trace with an open hand in air.",
+    "harder": "Add a stationary guard check.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      3
+    ]
+  },
+  {
+    "id": "trio",
+    "name": "Three shapes",
+    "category": "bag",
+    "prerequisites": [
+      "hook"
+    ],
+    "instructions": "In air trace jab, cross, lead hook, with a pause between shapes.",
+    "objective": "Keep the arc small.",
+    "parentCue": "Keep the arc small.",
+    "easier": "Use straight hands only.",
+    "harder": "Name the last shape.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "reararc",
+    "name": "Mirror crescent",
+    "category": "bag",
+    "prerequisites": [
+      "rearhook"
+    ],
+    "instructions": "Draw a compact rear hook in air and freeze in balance.",
+    "objective": "Keep your lead glove home.",
+    "parentCue": "Keep your lead glove home.",
+    "easier": "Turn without arm motion.",
+    "harder": "Alternate one arc from each side.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      4
+    ]
+  },
+  {
+    "id": "blend",
+    "name": "Arc switch",
+    "category": "bag",
+    "prerequisites": [
+      "rearhook"
+    ],
+    "instructions": "Draw a lead arc, reset, then a rear arc in air.",
+    "objective": "Stand tall after each shape.",
+    "parentCue": "Stand tall after each shape.",
+    "easier": "Pick one side.",
+    "harder": "Let Dad call the side.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "tilt",
+    "name": "Window shift",
+    "category": "bag",
+    "prerequisites": [
+      "slip"
+    ],
+    "instructions": "Slide your nose just past an imaginary window edge and return to centre.",
+    "objective": "Eyes on the same spot.",
+    "parentCue": "Eyes on the same spot.",
+    "easier": "Move only a little.",
+    "harder": "Pause at centre.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg"
+  },
+  {
+    "id": "exit",
+    "name": "Two then travel",
+    "category": "bag",
+    "prerequisites": [
+      "reset"
+    ],
+    "instructions": "Trace a straight pair, settle, step back and rebuild your guard.",
+    "objective": "Hands first, then feet.",
+    "parentCue": "Hands first, then feet.",
+    "easier": "One tap then stop.",
+    "harder": "Choose the step direction.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "scoop",
+    "name": "Lift a ribbon",
+    "category": "bag",
+    "prerequisites": [
+      "upper"
+    ],
+    "instructions": "Trace a small rising lead-hand curve in air.",
+    "objective": "Start close and finish close.",
+    "parentCue": "Start close and finish close.",
+    "easier": "Trace with a relaxed open hand.",
+    "harder": "Say five on the curve.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      5
+    ]
+  },
+  {
+    "id": "rearscoop",
+    "name": "Other ribbon",
+    "category": "bag",
+    "prerequisites": [
+      "rearupper"
+    ],
+    "instructions": "Trace the rising shape in air from your rear side.",
+    "objective": "Keep the wrist in line.",
+    "parentCue": "Keep the wrist in line.",
+    "easier": "Practise without a glove in air.",
+    "harder": "Alternate sides with a reset.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg",
+    "numbers": [
+      6
+    ]
+  },
+  {
+    "id": "signal",
+    "name": "Two signs",
+    "category": "bag",
+    "prerequisites": [
+      "choice"
+    ],
+    "instructions": "One finger means a jab in air. An open palm means stand still.",
+    "objective": "Listen before you move.",
+    "parentCue": "Listen before you move.",
+    "easier": "Use a spoken call.",
+    "harder": "Switch who calls.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg"
+  },
+  {
+    "id": "route",
+    "name": "Pick a route",
+    "category": "bag",
+    "prerequisites": [
+      "reset"
+    ],
+    "instructions": "Choose a straight pair or a single jab, then move one step.",
+    "objective": "Tell Dad the plan first.",
+    "parentCue": "Tell Dad the plan first.",
+    "easier": "One shape only.",
+    "harder": "Choose a new route next time.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg"
+  },
+  {
+    "id": "coach",
+    "name": "Coach switch",
+    "category": "bag",
+    "prerequisites": [
+      "teach"
+    ],
+    "instructions": "Teach Dad one familiar glove shape beside the bag.",
+    "objective": "Can you describe the finish?",
+    "parentCue": "Can you describe the finish?",
+    "easier": "Point and let Dad name it.",
+    "harder": "Give one kind correction.",
+    "commonMistake": "Moving on before both hands return.",
+    "suggestedSec": 60,
+    "equipment": [
+      "gloves and wraps for bag contact"
+    ],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Shadow only for curved paths. Light taps on a stationary bag for straight paths.",
+    "illustration": "/cards/bag.svg"
+  },
+  {
+    "id": "rails",
+    "name": "Two rails",
+    "category": "feet",
+    "prerequisites": [],
+    "instructions": "March in place and stop with one foot on each imaginary track.",
+    "objective": "Leave daylight between your feet.",
+    "parentCue": "Leave daylight between your feet.",
+    "easier": "Walk slowly.",
+    "harder": "Freeze on a clap.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "stamps",
+    "name": "Soft stamps",
+    "category": "feet",
+    "prerequisites": [],
+    "instructions": "Lift one foot a little and place it quietly beside its shadow.",
+    "objective": "Can Dad hear the landing?",
+    "parentCue": "Can Dad hear the landing?",
+    "easier": "Shift weight without lifting.",
+    "harder": "Change the rhythm.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "clock",
+    "name": "Clock toes",
+    "category": "feet",
+    "prerequisites": [],
+    "instructions": "Tap a toe toward twelve, three and six on an imaginary clock.",
+    "objective": "Stand tall between taps.",
+    "parentCue": "Stand tall between taps.",
+    "easier": "Two directions only.",
+    "harder": "Let Dad call the hour.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "bridge",
+    "name": "Cross the bridge",
+    "category": "feet",
+    "prerequisites": [],
+    "instructions": "Walk a wide imaginary bridge and stop at the end.",
+    "objective": "Look at the far end.",
+    "parentCue": "Look at the far end.",
+    "easier": "Make the bridge wider.",
+    "harder": "Add a midway stop.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "lanes",
+    "name": "Lane walk",
+    "category": "feet",
+    "prerequisites": [
+      "travel"
+    ],
+    "instructions": "Step forward with the front foot and bring the back foot along.",
+    "objective": "Keep the gap.",
+    "parentCue": "Keep the gap.",
+    "easier": "One small step.",
+    "harder": "Travel twice and freeze.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "reverse",
+    "name": "Return ticket",
+    "category": "feet",
+    "prerequisites": [
+      "travel"
+    ],
+    "instructions": "Move back foot first, then gather the front foot.",
+    "objective": "Find your original stance.",
+    "parentCue": "Find your original stance.",
+    "easier": "Tiny step back.",
+    "harder": "Alternate forward and back.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "compass",
+    "name": "Compass slide",
+    "category": "feet",
+    "prerequisites": [
+      "side"
+    ],
+    "instructions": "Slide to either side then settle on your two tracks.",
+    "objective": "Nearest foot starts.",
+    "parentCue": "Nearest foot starts.",
+    "easier": "Pick one side.",
+    "harder": "Call your own direction.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "gate",
+    "name": "Step through",
+    "category": "feet",
+    "prerequisites": [
+      "travel"
+    ],
+    "instructions": "Imagine a gate opening, step through, then park.",
+    "objective": "Stand still inside the gate.",
+    "parentCue": "Stand still inside the gate.",
+    "easier": "March in place.",
+    "harder": "Reverse back out.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "corner",
+    "name": "Two corners",
+    "category": "feet",
+    "prerequisites": [
+      "side"
+    ],
+    "instructions": "Travel a short L shape with a stop at its corner.",
+    "objective": "Rebuild stance at the turn.",
+    "parentCue": "Rebuild stance at the turn.",
+    "easier": "Travel one edge.",
+    "harder": "Reverse the L.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "islands",
+    "name": "Island crossing",
+    "category": "feet",
+    "prerequisites": [],
+    "instructions": "Walk from one imagined island to the next and balance on arrival.",
+    "objective": "Find a quiet landing.",
+    "parentCue": "Find a quiet landing.",
+    "easier": "Use two feet to land.",
+    "harder": "Briefly lift a heel.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "switchback",
+    "name": "Switchback trail",
+    "category": "feet",
+    "prerequisites": [
+      "side"
+    ],
+    "instructions": "Slide left then travel back along a short zigzag.",
+    "objective": "Take one direction at a time.",
+    "parentCue": "Take one direction at a time.",
+    "easier": "Walk the path.",
+    "harder": "Let Dad pick the corner.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "pendulum",
+    "name": "Pendulum sway",
+    "category": "feet",
+    "prerequisites": [],
+    "instructions": "Shift weight gently from foot to foot.",
+    "objective": "Keep knees soft.",
+    "parentCue": "Keep knees soft.",
+    "easier": "Smaller sway.",
+    "harder": "Freeze on a side.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "shadow",
+    "name": "Follow my feet",
+    "category": "feet",
+    "prerequisites": [
+      "travel"
+    ],
+    "instructions": "Stand side by side and copy the leader’s small step.",
+    "objective": "Match the finish.",
+    "parentCue": "Match the finish.",
+    "easier": "Leader goes slowly.",
+    "harder": "Switch leaders.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "frame",
+    "name": "Window frame",
+    "category": "feet",
+    "prerequisites": [
+      "slip"
+    ],
+    "instructions": "Move your nose slightly left of centre, return, then right.",
+    "objective": "Keep your feet steady.",
+    "parentCue": "Keep your feet steady.",
+    "easier": "Shift once.",
+    "harder": "Follow Dad’s finger.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "map",
+    "name": "Map maker",
+    "category": "feet",
+    "prerequisites": [
+      "choice"
+    ],
+    "instructions": "Name two directions, walk them and stop.",
+    "objective": "Remember the order.",
+    "parentCue": "Remember the order.",
+    "easier": "One direction.",
+    "harder": "Teach the route back.",
+    "commonMistake": "Letting the feet meet or cross.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/feet.svg"
+  },
+  {
+    "id": "march",
+    "name": "Parade march",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Walk on the spot and swing opposite arms.",
+    "objective": "Find an easy rhythm.",
+    "parentCue": "Find an easy rhythm.",
+    "easier": "Keep knees low.",
+    "harder": "Clap every fourth step.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "bear",
+    "name": "Little bear",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "On clear floor, crawl on hands and knees a few steps, then sit back.",
+    "objective": "Place hands softly.",
+    "parentCue": "Place hands softly.",
+    "easier": "Rock on all fours.",
+    "harder": "Change direction.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "squat",
+    "name": "Sit on a cloud",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Send hips back, bend both knees comfortably and stand.",
+    "objective": "Keep both heels down.",
+    "parentCue": "Keep both heels down.",
+    "easier": "Small bend.",
+    "harder": "Pause halfway.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "reach",
+    "name": "Tall tree",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Stretch one hand overhead and lower it, then swap.",
+    "objective": "Keep breathing freely.",
+    "parentCue": "Keep breathing freely.",
+    "easier": "Reach to shoulder level.",
+    "harder": "Rise gently onto toes.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "wall",
+    "name": "Wall press",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Place palms on a solid wall, bend elbows slightly and press away.",
+    "objective": "Keep body in one line.",
+    "parentCue": "Keep body in one line.",
+    "easier": "Stand closer.",
+    "harder": "Pause near the wall.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "bird",
+    "name": "Bird balance",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "From hands and knees slide one foot back, then return.",
+    "objective": "Keep the hips facing the floor.",
+    "parentCue": "Keep the hips facing the floor.",
+    "easier": "Slide a hand instead.",
+    "harder": "Lift the extended foot a little.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "heel",
+    "name": "Heel elevator",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Rise onto toes beside a wall and lower slowly.",
+    "objective": "Lower without a bump.",
+    "parentCue": "Lower without a bump.",
+    "easier": "Hold the wall.",
+    "harder": "Pause at the top.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "frog",
+    "name": "Pond steps",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Squat a little, stand, then step to the next lily pad.",
+    "objective": "Stand before stepping.",
+    "parentCue": "Stand before stepping.",
+    "easier": "Use a shallow bend.",
+    "harder": "Add a second pad.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "crab",
+    "name": "Crab taps",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Sit with bent knees and hands beside hips. Tap toes alternately.",
+    "objective": "Keep shoulders comfortable.",
+    "parentCue": "Keep shoulders comfortable.",
+    "easier": "Sit upright and tap.",
+    "harder": "Reach toward the opposite knee.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "star",
+    "name": "Standing stars",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Step one foot sideways as arms open, then close and switch.",
+    "objective": "Land lightly.",
+    "parentCue": "Land lightly.",
+    "easier": "Use arms only.",
+    "harder": "Change the rhythm.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "curl",
+    "name": "Seed to tree",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Curl into a comfortable little shape, then slowly grow tall.",
+    "objective": "Open the hands last.",
+    "parentCue": "Open the hands last.",
+    "easier": "Start standing.",
+    "harder": "Balance on tiptoe at the end.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "hinge",
+    "name": "Bow and rise",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Soften knees and send hips back as though closing a drawer.",
+    "objective": "Keep back long.",
+    "parentCue": "Keep back long.",
+    "easier": "Small bow.",
+    "harder": "Pause before standing.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "balance",
+    "name": "Flamingo",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Lift one foot just off the floor, set it down and switch.",
+    "objective": "Look at a still spot.",
+    "parentCue": "Look at a still spot.",
+    "easier": "Keep toe touching.",
+    "harder": "Turn palms upward.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "roll",
+    "name": "Shoulder wheels",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Roll shoulders gently backward while walking in place.",
+    "objective": "Let arms hang heavy.",
+    "parentCue": "Let arms hang heavy.",
+    "easier": "Stand still.",
+    "harder": "Time a roll to two steps.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "crossbody",
+    "name": "Cross-body march",
+    "category": "floor",
+    "prerequisites": [],
+    "instructions": "Touch hand to the opposite lifted thigh, then switch.",
+    "objective": "Meet in the middle.",
+    "parentCue": "Meet in the middle.",
+    "easier": "Touch same-side thigh.",
+    "harder": "Make a slow four-beat pattern.",
+    "commonMistake": "Holding the breath or hurrying.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/floor.svg"
+  },
+  {
+    "id": "lights",
+    "name": "Traffic lights",
+    "category": "game",
+    "prerequisites": [],
+    "instructions": "Green means walk; red means freeze. Trade callers.",
+    "objective": "Make a quiet stop.",
+    "parentCue": "Make a quiet stop.",
+    "easier": "Use just red.",
+    "harder": "Add yellow for slow motion.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "statue",
+    "name": "Museum statues",
+    "category": "game",
+    "prerequisites": [],
+    "instructions": "Walk around an imaginary museum. Freeze in a new shape on a clap.",
+    "objective": "Hold long enough for Dad to copy.",
+    "parentCue": "Hold long enough for Dad to copy.",
+    "easier": "Two-foot statues.",
+    "harder": "Swap the clapper.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "echoes",
+    "name": "Rhythm postcard",
+    "category": "game",
+    "prerequisites": [],
+    "instructions": "Clap two beats for a partner to echo, then swap.",
+    "objective": "Hear the whole message.",
+    "parentCue": "Hear the whole message.",
+    "easier": "One beat.",
+    "harder": "Add a pause.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "colours",
+    "name": "Colour compass",
+    "category": "game",
+    "prerequisites": [
+      "side"
+    ],
+    "instructions": "Assign colours to left and right. Call one colour and take one slide.",
+    "objective": "Let feet settle after the call.",
+    "parentCue": "Let feet settle after the call.",
+    "easier": "Point too.",
+    "harder": "Swap the colour map.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "dots",
+    "name": "Post the letter",
+    "category": "game",
+    "prerequisites": [
+      "jab"
+    ],
+    "instructions": "Choose an imaginary stamp on the bag, place one soft jab, then collect the next letter.",
+    "objective": "Return the glove before choosing.",
+    "parentCue": "Return the glove before choosing.",
+    "easier": "Post in the air.",
+    "harder": "Name a new stamp.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "music",
+    "name": "Freeze the band",
+    "category": "game",
+    "prerequisites": [],
+    "instructions": "Hum or clap as the child moves. On silence, freeze. Swap roles.",
+    "objective": "Let the child invent a pose.",
+    "parentCue": "Let the child invent a pose.",
+    "easier": "Walk slowly.",
+    "harder": "Copy the final pose.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "window",
+    "name": "Peekaboo window",
+    "category": "game",
+    "prerequisites": [
+      "slip"
+    ],
+    "instructions": "Dad points beside an imaginary window. Shift a little to peek out.",
+    "objective": "Move just enough to peek.",
+    "parentCue": "Move just enough to peek.",
+    "easier": "Point to one side.",
+    "harder": "Give the direction after a pause.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "fork",
+    "name": "Choose the path",
+    "category": "game",
+    "prerequisites": [
+      "reset"
+    ],
+    "instructions": "Choose tap or step when Dad offers two paths. Tell him the choice.",
+    "objective": "Make a deliberate choice.",
+    "parentCue": "Make a deliberate choice.",
+    "easier": "One path at a time.",
+    "harder": "Reverse roles.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "radio",
+    "name": "Radio operator",
+    "category": "game",
+    "prerequisites": [
+      "choice"
+    ],
+    "instructions": "Dad calls one known number or says hold. Repeat the call, then show it in air.",
+    "objective": "A quiet hold counts too.",
+    "parentCue": "A quiet hold counts too.",
+    "easier": "Use only one and hold.",
+    "harder": "Let the child broadcast.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "extension",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "gallery",
+    "name": "Movement gallery",
+    "category": "game",
+    "prerequisites": [
+      "teach"
+    ],
+    "instructions": "Choose a favourite move, name the exhibit, then teach it to Dad.",
+    "objective": "Notice one thing Dad did well.",
+    "parentCue": "Notice one thing Dad did well.",
+    "easier": "Choose between two moves.",
+    "harder": "Join two exhibits.",
+    "commonMistake": "Rushing to answer a cue.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice",
+      "infants"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/game.svg"
+  },
+  {
+    "id": "breathe",
+    "name": "Quiet waves",
+    "category": "recovery",
+    "prerequisites": [],
+    "instructions": "Walk slowly as hands float up and down with easy breaths.",
+    "objective": "Let breathing settle.",
+    "parentCue": "Let breathing settle.",
+    "easier": "Sit comfortably.",
+    "harder": "Choose the wave rhythm.",
+    "commonMistake": "Forcing the movement.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/recovery.svg"
+  },
+  {
+    "id": "cool",
+    "name": "Shake it out",
+    "category": "recovery",
+    "prerequisites": [],
+    "instructions": "Walk in a small circle; gently loosen hands and shoulders.",
+    "objective": "Tell Dad one thing that felt easier.",
+    "parentCue": "Tell Dad one thing that felt easier.",
+    "easier": "Stand still.",
+    "harder": "Show your favourite finish.",
+    "commonMistake": "Forcing the movement.",
+    "suggestedSec": 60,
+    "equipment": [],
+    "age": "7 with supervising adult",
+    "difficulty": "foundation",
+    "sources": [
+      "canada",
+      "choice"
+    ],
+    "limit": "Use a clear floor and a comfortable range. Rest whenever wanted.",
+    "illustration": "/cards/recovery.svg"
+  }
+]

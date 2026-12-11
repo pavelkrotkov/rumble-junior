@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "id": "W02-S01",
+  "title": "The other glove",
+  "week": 2,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Trace the rear straight without tipping forward.",
+  "introduces": [
+    "cross"
+  ],
+  "prerequisites": [
+    "base",
+    "guard",
+    "jab"
+  ],
+  "review": [
+    "jab"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Rear hip turns gently and the child can pause at the finish.",
+  "coach": "Can both feet support the finish? Ask the child to choose another try or a break.",
+  "easier": "Practise just the turn.",
+  "harder": "Add a quiet bag touch.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "pendulum"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "two",
+      "video": "studio-W02-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "two"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "two",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "squat"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "two",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Turn gently on the rear foot and trace a straight line in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can both feet support the finish?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "heel"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "echo",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Parent says one. Answer with one light tap after the call ends."
+        },
+        {
+          "seconds": 30,
+          "cue": "Wait for the word."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bird"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "two",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Turn gently on the rear foot and trace a straight line in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can both feet support the finish?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bear"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "echoes"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Rear hip turns gently and the child can pause at the finish."
+    }
+  ]
+}

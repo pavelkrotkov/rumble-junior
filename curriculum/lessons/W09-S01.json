@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "id": "W09-S01",
+  "title": "Lift the ribbon",
+  "week": 9,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Explore a short lead rising curve in air when ready.",
+  "introduces": [
+    "upper"
+  ],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "reset",
+    "side",
+    "travel"
+  ],
+  "review": [
+    "hook",
+    "jab"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can keep the rising path close and return comfortably.",
+  "coach": "Start close and finish close. Ask the child to choose another try or a break.",
+  "easier": "Trace with a relaxed open hand.",
+  "harder": "Say five on the curve.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "pendulum"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "reach"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "scoop",
+      "video": "studio-W09-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "scoop"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "scoop",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "arc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small lead-side hook in air and return."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish looking forward."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "curl"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "scoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small rising lead-hand curve in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Start close and finish close."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crab"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "scoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small rising lead-hand curve in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Start close and finish close."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "music"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can keep the rising path close and return comfortably."
+    }
+  ]
+}

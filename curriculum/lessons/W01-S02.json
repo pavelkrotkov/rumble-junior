@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "id": "W01-S02",
+  "title": "Deliver one letter",
+  "week": 1,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Place one gentle lead-hand touch and recover.",
+  "introduces": [
+    "jab"
+  ],
+  "prerequisites": [
+    "base",
+    "guard"
+  ],
+  "review": [
+    "guard"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Lead glove returns beside the cheek while the other stays home.",
+  "coach": "Bring the glove home. Ask the child to choose another try or a break.",
+  "easier": "Trace it in air.",
+  "harder": "Choose a new dot.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "islands"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "one",
+      "video": "studio-W01-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "one"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "one",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "mirror",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Face the same way and copy Dad’s ready shape."
+        },
+        {
+          "seconds": 30,
+          "cue": "Let your shoulders soften."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bear"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "reach"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "echo",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Parent says one. Answer with one light tap after the call ends."
+        },
+        {
+          "seconds": 30,
+          "cue": "Wait for the word."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "stamps"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "dots"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Lead glove returns beside the cheek while the other stays home."
+    }
+  ]
+}

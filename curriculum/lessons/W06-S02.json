@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "W06-S02",
+  "title": "Choose an arc",
+  "week": 6,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Recognize lead and rear shapes after a full reset.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "rearhook",
+    "side",
+    "travel"
+  ],
+  "review": [
+    "hook",
+    "rearhook",
+    "side"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Distinguishes the two sides on a slow call.",
+  "coach": "Finish looking forward. Ask the child to choose another try or a break.",
+  "easier": "Trace with an open hand in air.",
+  "harder": "Add a stationary guard check.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "islands"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "corner"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "arc",
+      "video": "studio-W06-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "arc"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "arc",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "reararc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Draw a compact rear hook in air and freeze in balance."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep your lead glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "squat"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "arc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small lead-side hook in air and return."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish looking forward."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "blend",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Draw a lead arc, reset, then a rear arc in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Stand tall after each shape."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "switchback"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "trio",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "In air trace jab, cross, lead hook, with a pause between shapes."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the arc small."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "curl"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "statue"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Distinguishes the two sides on a slow call."
+    }
+  ]
+}

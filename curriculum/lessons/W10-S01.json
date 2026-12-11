@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "id": "W10-S01",
+  "title": "Draw the shapes",
+  "week": 10,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Distinguish straight, level-arc and rising hand paths.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "reset",
+    "side",
+    "travel",
+    "upper"
+  ],
+  "review": [
+    "hook",
+    "jab",
+    "reset",
+    "travel",
+    "upper"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can show one difference between two paths.",
+  "coach": "Finish looking forward. Ask the child to choose another try or a break.",
+  "easier": "Trace with an open hand in air.",
+  "harder": "Add a stationary guard check.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "rails"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "shadow"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "arc",
+      "video": "studio-W10-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "arc"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "arc",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "hinge"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "arc",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small lead-side hook in air and return."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish looking forward."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "star"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "scoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small rising lead-hand curve in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Start close and finish close."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "gate"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "route",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Choose a straight pair or a single jab, then move one step."
+        },
+        {
+          "seconds": 30,
+          "cue": "Tell Dad the plan first."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "squat"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "statue"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can show one difference between two paths."
+    }
+  ]
+}

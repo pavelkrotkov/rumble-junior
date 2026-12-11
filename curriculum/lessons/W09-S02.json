@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "id": "W09-S02",
+  "title": "Matching ribbons",
+  "week": 9,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Differentiate a rear rising curve from the lead curve.",
+  "introduces": [
+    "rearupper"
+  ],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "rearhook",
+    "reset",
+    "side",
+    "travel",
+    "upper"
+  ],
+  "review": [
+    "rearhook",
+    "side",
+    "upper"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can name the starting side and stop the curve in control.",
+  "coach": "Keep the wrist in line. Ask the child to choose another try or a break.",
+  "easier": "Practise without a glove in air.",
+  "harder": "Alternate sides with a reset.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "clock"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "rearscoop",
+      "video": "studio-W09-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "rearscoop"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "rearscoop",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "scoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a small rising lead-hand curve in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Start close and finish close."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "bird"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "rearscoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace the rising shape in air from your rear side."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the wrist in line."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "wall"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "rearscoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace the rising shape in air from your rear side."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the wrist in line."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "heel"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "blend",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Draw a lead arc, reset, then a rear arc in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Stand tall after each shape."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "corner"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "echoes"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can name the starting side and stop the curve in control."
+    }
+  ]
+}

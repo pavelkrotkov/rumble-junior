@@ -9,8 +9,36 @@
     "type": "manual",
     "localPath": "private/canada.pdf",
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Federation coach education. Section 6 prioritizes balance, coordination and agility through age nine. Use one observation per try.",
+    "locator": "pp. 35–36, 42, 50, 73–77",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "workbook",
@@ -22,8 +50,36 @@
     "type": "manual",
     "localPath": "private/workbook.pdf",
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Coach preparation prompts for warm-up and basic technique. Planning aid rather than a child lesson script.",
+    "locator": "pp. 15–18",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "england",
@@ -35,8 +91,36 @@
     "type": "manual",
     "localPath": "private/england.pdf",
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "National governing body. Templates connect session objective to coaching and feedback. Most technical sections address wider ages.",
+    "locator": "pp. 42, 48, 125–127, 133–135",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "infants",
@@ -48,8 +132,36 @@
     "type": "www.honourandglory.co.uk",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Club lesson for a group. Adapt to side-by-side parent and child and remove forfeits.",
+    "locator": "Animal warm-up; traffic lights; freeze dance",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "hg",
@@ -62,7 +174,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "foundation",
@@ -74,8 +189,19 @@
     "type": "www.honourandglory.co.uk",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02"
+    ],
+    "notes": "Club plan includes direction changes and guard checks. Use isolated short steps.",
+    "locator": "Footwork patterns; stance and guard",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "agility",
@@ -87,8 +213,16 @@
     "type": "www.honourandglory.co.uk",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02"
+    ],
+    "notes": "Group agility reference. Reduce space and pace for one child.",
+    "locator": "Footwork session",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "solo",
@@ -101,7 +235,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "choice",
@@ -109,12 +246,40 @@
     "title": "Coaching boxing to children",
     "url": "https://www.playtheirway.org/resources/coaching-tips/top-tips-for-coaching-boxing-to-children/",
     "date": "2026-12-11",
-    "access": "403",
+    "access": "403 direct; verified via web reader",
     "type": "www.playtheirway.org",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Coach interview retrieved via web reader. Take turns leading and invite a choice at review.",
+    "locator": "Voice, choice and journey",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "log",
@@ -126,8 +291,36 @@
     "type": "lauren-wolman-fm10.squarespace.com",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Eyewitness adult account. Three floor then three bag rounds precede shorter blocks. Number cues and visible changes informed layout.",
+    "locator": "Rounds 1–10",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "ostrom",
@@ -139,8 +332,36 @@
     "type": "www.vitalproteins.com",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Adult instructor article, structured in ostrom-reference.json. Use changed prompts inside a round; child workload designed separately.",
+    "locator": "Rounds 1–5",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "rumble-channel",
@@ -153,7 +374,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "rumble-a",
@@ -166,7 +390,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "rumble-b",
@@ -179,7 +406,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "first",
@@ -191,8 +421,36 @@
     "type": "www.rumbleboxinggym.com",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Official format source. Adults switch sides in blocks. Use named stations and previews.",
+    "locator": "First class description",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "classes",
@@ -204,8 +462,36 @@
     "type": "www.rumbleboxinggym.com",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S01",
+      "W01-S02",
+      "W02-S01",
+      "W02-S02",
+      "W03-S01",
+      "W03-S02",
+      "W04-S01",
+      "W04-S02",
+      "W05-S01",
+      "W05-S02",
+      "W06-S01",
+      "W06-S02",
+      "W07-S01",
+      "W07-S02",
+      "W08-S01",
+      "W08-S02",
+      "W09-S01",
+      "W09-S02",
+      "W10-S01",
+      "W10-S02",
+      "W11-S01",
+      "W11-S02",
+      "W12-S01",
+      "W12-S02"
+    ],
+    "notes": "Commercial class catalogue. Supports the two-station concept only.",
+    "locator": "Class formats",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "jeffries-kids",
@@ -218,7 +504,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "jeffries",
@@ -231,7 +520,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "warrior",
@@ -244,7 +536,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "archive",
@@ -257,7 +552,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Mixed adult home exercise archive. Individual suitability requires review.",
+    "locator": "Stay active collection",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "stpaul",
@@ -269,8 +567,15 @@
     "type": "www.stpaulsboxing.co.uk",
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
-    "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "sessions": [
+      "W01-S02",
+      "W02-S01",
+      "W02-S02"
+    ],
+    "notes": "Club identifies straight-punch drill as adaptable to air practice.",
+    "locator": "Coach Darren introduction",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "lissenden",
@@ -283,7 +588,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Google Books confirms 192 pages, ISBN and non-contact fitness emphasis.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "swope",
@@ -296,7 +604,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Catalogue confirms numbered youth drills; interior quality unverified.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "marksman",
@@ -309,7 +620,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Challenge page; product quality unverified.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "wake",
@@ -322,7 +636,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Visible syllabus includes primary-school games and adult fatigue drills. Selective parent reference.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "sweat",
@@ -335,7 +652,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "General youth classes, no verified boxing progression.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "grid",
@@ -348,7 +668,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "grid-solo",
@@ -361,7 +684,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "grid-drills",
@@ -374,7 +700,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "grid-timer",
@@ -387,7 +716,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "paak",
@@ -400,7 +732,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "reveal",
@@ -413,7 +748,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "auto",
@@ -426,7 +764,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "media",
@@ -439,7 +780,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "coach",
@@ -452,7 +796,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "coach-live",
@@ -465,7 +812,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "crosswatch",
@@ -478,7 +828,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "player",
@@ -491,7 +844,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "tidal",
@@ -504,7 +860,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "duck",
@@ -517,7 +876,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "tv",
@@ -530,7 +892,10 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   },
   {
     "id": "tv-general",
@@ -543,6 +908,25 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Candidate reference; no curriculum dependency."
+    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "locator": "",
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
+  },
+  {
+    "id": "long",
+    "organization": "Tony Jeffries",
+    "title": "How to Box 101",
+    "url": "https://www.youtube.com/watch?v=D8DouKeOkfI",
+    "date": "2026-12-11",
+    "access": "200",
+    "type": "youtube",
+    "rights": "Embed or link; no redistribution.",
+    "localPath": null,
+    "locator": "Creator chapters",
+    "notes": "Olympic boxing medallist. Chapter-based parent preview clips only.",
+    "sessions": [],
+    "age": "Parent reference; adaptation required",
+    "limitation": "No license to republish inferred from public access."
   }
 ]

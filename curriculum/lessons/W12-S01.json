@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "W12-S01",
+  "title": "Curate your gallery",
+  "week": 12,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Explain one movement using a short cue of your own.",
+  "introduces": [
+    "teach"
+  ],
+  "prerequisites": [
+    "base",
+    "choice",
+    "cross",
+    "guard",
+    "jab",
+    "pair",
+    "reset",
+    "travel"
+  ],
+  "review": [
+    "guard",
+    "reset"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can show Dad a finish and name one thing to look for.",
+  "coach": "Can you describe the finish? Ask the child to choose another try or a break.",
+  "easier": "Point and let Dad name it.",
+  "harder": "Give one kind correction.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "march"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "islands"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "coach",
+      "video": "studio-W12-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "coach"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "coach",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "mirror",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Face the same way and copy Dad’s ready shape."
+        },
+        {
+          "seconds": 30,
+          "cue": "Let your shoulders soften."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "curl"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "coach",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Teach Dad one familiar glove shape beside the bag."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can you describe the finish?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "star"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "route",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Choose a straight pair or a single jab, then move one step."
+        },
+        {
+          "seconds": 30,
+          "cue": "Tell Dad the plan first."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "coach",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Teach Dad one familiar glove shape beside the bag."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can you describe the finish?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "gallery"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can show Dad a finish and name one thing to look for."
+    }
+  ]
+}

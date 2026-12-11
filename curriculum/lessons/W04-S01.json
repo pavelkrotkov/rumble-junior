@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "W04-S01",
+  "title": "Across the tracks",
+  "week": 4,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Slide sideways without bringing feet together.",
+  "introduces": [
+    "side"
+  ],
+  "prerequisites": [
+    "base",
+    "guard",
+    "jab",
+    "travel"
+  ],
+  "review": [
+    "base",
+    "jab"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Gap between feet remains after a slide in either direction.",
+  "coach": "Keep a lane between your feet. Ask the child to choose another try or a break.",
+  "easier": "Separate step and jab with a breath.",
+  "harder": "Change direction.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "rails"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "pendulum"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "edge",
+      "video": "studio-W04-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "edge"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "edge",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "home",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Beside the bag, step onto two imaginary rails and freeze."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can you stand quietly?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "compass"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "edge",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide sideways beside the bag, stop, then jab in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep a lane between your feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "star"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "one",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Tap one imaginary dot with the lead glove, then reset."
+        },
+        {
+          "seconds": 30,
+          "cue": "Bring the glove home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "corner"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "edge",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide sideways beside the bag, stop, then jab in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep a lane between your feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "heel"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "colours"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Gap between feet remains after a slide in either direction."
+    }
+  ]
+}

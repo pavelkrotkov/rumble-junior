@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "id": "W07-S02",
+  "title": "Move on silence",
+  "week": 7,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Distinguish a quiet shift from a travelling step.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "guard",
+    "jab",
+    "side",
+    "slip",
+    "travel"
+  ],
+  "review": [
+    "jab",
+    "side",
+    "slip",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Shows different responses to shift and step.",
+  "coach": "Keep a lane between your feet. Ask the child to choose another try or a break.",
+  "easier": "Separate step and jab with a breath.",
+  "harder": "Change direction.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "clock"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "rails"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "edge",
+      "video": "studio-W07-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "edge"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "edge",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "tilt",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide your nose just past an imaginary window edge and return to centre."
+        },
+        {
+          "seconds": 30,
+          "cue": "Eyes on the same spot."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "frame"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "edge",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide sideways beside the bag, stop, then jab in air."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep a lane between your feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "corner"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "tilt",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Slide your nose just past an imaginary window edge and return to centre."
+        },
+        {
+          "seconds": 30,
+          "cue": "Eyes on the same spot."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "wall"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "walk",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Take a step, park both feet and trace one jab."
+        },
+        {
+          "seconds": 30,
+          "cue": "Feet finish before the glove starts."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "star"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "window"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Shows different responses to shift and step."
+    }
+  ]
+}

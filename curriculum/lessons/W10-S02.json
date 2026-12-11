@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "id": "W10-S02",
+  "title": "Build your phrase",
+  "week": 10,
+  "session": 2,
+  "targetAge": 7,
+  "objective": "Choose two familiar shapes with a reset between them.",
+  "introduces": [],
+  "prerequisites": [
+    "base",
+    "cross",
+    "guard",
+    "hook",
+    "jab",
+    "pair",
+    "rearupper",
+    "reset",
+    "side",
+    "travel",
+    "upper"
+  ],
+  "review": [
+    "hook",
+    "pair",
+    "rearupper",
+    "reset",
+    "side",
+    "travel"
+  ],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Child chooses a comfortable phrase and repeats it.",
+  "coach": "Keep the arc small. Ask the child to choose another try or a break.",
+  "easier": "Use straight hands only.",
+  "harder": "Name the last shape.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "islands"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "reverse"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "trio",
+      "video": "studio-W10-S02"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "trio"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "trio",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "pair",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Place one light jab and one cross, then pause."
+        },
+        {
+          "seconds": 30,
+          "cue": "Finish with both gloves home."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "crossbody"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "trio",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "In air trace jab, cross, lead hook, with a pause between shapes."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the arc small."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "wall"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "rearscoop",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace the rising shape in air from your rear side."
+        },
+        {
+          "seconds": 30,
+          "cue": "Keep the wrist in line."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "compass"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "exit",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Trace a straight pair, settle, step back and rebuild your guard."
+        },
+        {
+          "seconds": 30,
+          "cue": "Hands first, then feet."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "frog"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "fork"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Child chooses a comfortable phrase and repeats it."
+    }
+  ]
+}

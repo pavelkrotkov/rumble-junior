@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "id": "W01-S01",
+  "title": "Find your tracks",
+  "week": 1,
+  "session": 1,
+  "targetAge": 7,
+  "objective": "Build a stance you can leave and find again.",
+  "introduces": [
+    "base",
+    "guard"
+  ],
+  "prerequisites": [],
+  "review": [],
+  "equipment": [
+    "clear floor",
+    "water",
+    "optional stationary bag, child gloves and wraps"
+  ],
+  "assessment": "Can rebuild the staggered base twice without looking down.",
+  "coach": "Can you stand quietly? Ask the child to choose another try or a break.",
+  "easier": "Stand wider.",
+  "harder": "Step away and rebuild.",
+  "music": "studio",
+  "segments": [
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "rails"
+    },
+    {
+      "type": "warmup",
+      "seconds": 90,
+      "exercise": "stamps"
+    },
+    {
+      "type": "video",
+      "seconds": 24,
+      "exercise": "home",
+      "video": "studio-W01-S01"
+    },
+    {
+      "type": "practice",
+      "seconds": 66,
+      "exercise": "home"
+    },
+    {
+      "type": "practice",
+      "seconds": 60,
+      "exercise": "home",
+      "reps": 3
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "home",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Beside the bag, step onto two imaginary rails and freeze."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can you stand quietly?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "march"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "mirror",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Face the same way and copy Dad’s ready shape."
+        },
+        {
+          "seconds": 30,
+          "cue": "Let your shoulders soften."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "balance"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "home",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Beside the bag, step onto two imaginary rails and freeze."
+        },
+        {
+          "seconds": 30,
+          "cue": "Can you stand quietly?"
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "reach"
+    },
+    {
+      "type": "transition",
+      "seconds": 30,
+      "cue": "Check gloves and space. Choose air or a still bag."
+    },
+    {
+      "type": "bag",
+      "seconds": 60,
+      "exercise": "mirror",
+      "substeps": [
+        {
+          "seconds": 30,
+          "cue": "Face the same way and copy Dad’s ready shape."
+        },
+        {
+          "seconds": 30,
+          "cue": "Let your shoulders soften."
+        }
+      ]
+    },
+    {
+      "type": "rest",
+      "seconds": 30,
+      "cue": "Take a sip or sit. Remove gloves for the floor."
+    },
+    {
+      "type": "floor",
+      "seconds": 60,
+      "exercise": "curl"
+    },
+    {
+      "type": "game",
+      "seconds": 120,
+      "exercise": "statue"
+    },
+    {
+      "type": "cooldown",
+      "seconds": 90,
+      "exercise": "cool"
+    },
+    {
+      "type": "assessment",
+      "seconds": 0,
+      "cue": "Can rebuild the staggered base twice without looking down."
+    }
+  ]
+}
