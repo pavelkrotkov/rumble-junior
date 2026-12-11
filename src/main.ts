@@ -1,4 +1,6 @@
 import "./style.css";
+import { movement } from "./movement";
+import { enableDisplay, phone } from "./remote";
 import { readHistory, saveResult } from "./progress";
 import { Clock, type Step } from "./engine";
 import { lessons, exercise, skill, film, music, type Lesson } from "./data";
@@ -44,8 +46,16 @@ let week = 1,
   videos = true,
   lastTen = -1;
 const substitutes = new Map<number, string>();
+let pairCode = "",
+  pairing = false;
 const header = () =>
-  '<header><span class="brand"><i>≋</i> RUMBLE <b>JUNIOR</b></span><span class="studio">HOME STUDIO</span></header>';
+  '<header><span class="brand"><i>≋</i> RUMBLE <b>JUNIOR</b></span>' +
+  (pairing
+    ? '<span class="studio" id="pair-display">iPhone · /remote · ' +
+      (pairCode || "Connecting…") +
+      "</span>"
+    : button("pair", "Pair iPhone")) +
+  "</header>";
 const total = (l: Lesson) => l.segments.reduce((n, s) => n + s.seconds, 0);
 const label = (s?: Step) =>
   s?.exercise
@@ -499,9 +509,9 @@ function draw() {
     '<p id="cue"></p></div><div class="visual" id="visual">' +
     (s.type === "video"
       ? ""
-      : '<img src="' +
-        (e?.illustration || "/cards/recovery.svg") +
-        '" alt="">') +
+      : e
+        ? movement(e.id, clock.offset)
+        : '<img src="' + "/cards/recovery.svg" + '" alt="">') +
     '</div><div class="dial"><small>REMAINING</small><strong id="time"></strong></div></div><div class="track"><div id="progress"></div></div><div class="next"><span>UP NEXT</span> ' +
     esc(label(clock.steps[clock.index + 1])) +
     ' <small id="total"></small></div><nav>' +
@@ -550,6 +560,8 @@ function update() {
   const s = clock.current,
     e = clock.activeExercise ? exercise[clock.activeExercise] : undefined,
     remaining = s.seconds - clock.offset;
+  if (s.type !== "video" && e)
+    $("visual").innerHTML = movement(e.id, clock.offset);
   $("time").textContent = fmt(remaining);
   $("total").textContent =
     fmt(clock.elapsed) + " elapsed · " + fmt(clock.remaining) + " left";
@@ -628,6 +640,10 @@ root.addEventListener("change", () => {
 root.addEventListener("click", (evt) => {
   const a = (evt.target as Element).closest("button")?.dataset.action;
   if (!a) return;
+  if (a === "pair") {
+    pairDisplay();
+    return;
+  }
   if (a.startsWith("week-")) {
     week = Number(a.slice(5));
     library();
@@ -740,5 +756,50 @@ document.addEventListener("visibilitychange", () => {
     update();
   }
 });
-setInterval(update, 100);
-library();
+function pairDisplay() {
+  if (pairing) return;
+  pairing = true;
+  if (view === "library") library();
+  else {
+    const button = root.querySelector('[data-action="pair"]');
+    if (button) {
+      const tag = document.createElement("span");
+      tag.id = "pair-display";
+      tag.className = "studio";
+      button.replaceWith(tag);
+    }
+  }
+  enableDisplay(
+    root,
+    () => ({
+      context: [
+        view,
+        selected.id,
+        week,
+        view === "workout" ? clock.index : "",
+        root.querySelector(".finish>small")?.textContent || "",
+      ].join("/"),
+      title:
+        view === "workout"
+          ? selected.title +
+            " · " +
+            (root.querySelector(".arena h1")?.textContent || "")
+          : root.querySelector("h1")?.textContent || "Studio",
+      playlist: music[selected.music].playlistUrl,
+    }),
+    (code) => {
+      pairCode = code;
+      const tag = document.getElementById("pair-display");
+      if (tag)
+        tag.textContent = code
+          ? "iPhone · " + location.host + "/remote · " + code
+          : "Connecting…";
+    },
+  );
+}
+if (location.pathname.replace(/\/$/, "") === "/remote") phone(root);
+else {
+  setInterval(update, 100);
+  library();
+  if (location.pathname.replace(/\/$/, "") === "/tv") pairDisplay();
+}

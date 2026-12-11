@@ -1,5 +1,7 @@
 # Verification · 11 December 2026
 
+**Wireless gym setup:** Open **/tv** on the basement display and **/remote** on the iPhone. The phone controls lessons and opens the official TIDAL playlist. Each exercise now has its own looping movement demonstration. [Setup and playback controls](wireless.md).
+
 | Command or check | Observed result |
 |---|---|
 | npm run validate | 24 lessons, 64 exercises, 15 skills and 29 playable media records. All references, lesson schemas, chronology, round bounds, substep durations and required fields passed. |

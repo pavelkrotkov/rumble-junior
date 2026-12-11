@@ -1,5 +1,7 @@
 # Rumble Junior · handoff
 
+**Wireless gym setup:** Open **/tv** on the basement display and **/remote** on the iPhone. The phone controls lessons and opens the official TIDAL playlist. Each exercise now has its own looping movement demonstration. [Setup and playback controls](docs/wireless.md).
+
 ## Use it today
 
 The local checkout is `~/dev/rumble-junior`. The `~/Projects/RumbleJunior` alias points to that checkout. Public source is at [pavelkrotkov/rumble-junior](https://github.com/pavelkrotkov/rumble-junior). The private family archive is `/Volumes/MacWD4/My Documents/Rumble Junior/`; open **START HERE.html** for its clickable index.
@@ -28,4 +30,4 @@ Use [the studio](http://127.0.0.1:4173). For edits run `npm run dev`. Once depen
 
 1. Run the first lesson together on HDMI. Check readability and whether glove changes need a longer recovery interval.
 2. Review the child's own balance, comfort and enjoyment before adding the jab or any later skill. Save the parent's observations.
-3. Audition any optional online instructional segment and music on the gym speakers. The external clip index includes suggested windows with incomplete human audio/content review. Adult video timing and exercise sequences have incomplete verification. Phone remote control can follow the hardware trial.
+3. Audition any optional online instructional segment and music on the gym speakers. The external clip index includes suggested windows with incomplete human audio/content review. Adult video timing and exercise sequences have incomplete verification. The wireless phone remote is implemented; the hardware trial remains.

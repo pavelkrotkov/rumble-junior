@@ -431,3 +431,6 @@ nav {
   cursor: pointer;
   font-weight: 700;
 }
+.visual svg{display:block;width:100%;max-height:48vh}
+.handset{max-width:48rem}.handset input:not([type=checkbox]){color:inherit;background:#15272b;font:inherit;border:1px solid var(--line);padding:.7rem;width:9em}.handset form{display:flex;align-items:center;gap:.8rem}.handset label{display:block}.handset #remote-time{font:700 2.2rem ui-monospace,monospace;color:var(--lime)}#remote-controls{display:flex;gap:.6rem;flex-wrap:wrap}#remote-controls label{width:100%}#remote-controls button{min-height:45px}.handset h1{font-size:3rem}
+@media(max-width:800px){.stage:not(.video) .visual:has(svg){display:block;grid-column:1 / -1;grid-row:2}.visual svg{height:22vh}.stage header button{padding:.4rem}.stage header{gap:.3rem}.stage header .studio{font-size:.62rem}}

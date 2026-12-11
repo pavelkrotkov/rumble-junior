@@ -1,0 +1,265 @@
+type Field = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
+type Item = {
+  key: string;
+  title: string;
+  kind: string;
+  value?: string;
+  choices?: { value: string; title: string }[];
+};
+type Snapshot = {
+  type: "state";
+  context: string;
+  heading: string;
+  time: string;
+  cue: string;
+  items: Item[];
+  playlist: string;
+};
+const socketURL = location.origin.replace(/^http/, "ws") + "/studio-pair";
+function fieldKey(field: Field) {
+  return field.dataset.skill
+    ? "skill-" + field.dataset.skill
+    : field.getAttribute("name") === "mastered"
+      ? "mastered-" + field.value
+      : field.id;
+}
+export function enableDisplay(
+  root: HTMLElement,
+  info: () => { context: string; title: string; playlist: string },
+  onCode: (code: string) => void,
+) {
+  let socket: WebSocket,
+    previous = "",
+    stopped = false;
+  const items = () => {
+    const controls = new Map<string, { element: HTMLElement; item: Item }>();
+    for (const element of root.querySelectorAll<HTMLElement>(
+      "button[data-action],select,input,textarea",
+    )) {
+      let item: Item;
+      if (element instanceof HTMLButtonElement) {
+        const action = element.dataset.action!;
+        if (["full", "pair"].includes(action)) continue;
+        const context =
+          element.closest("article")?.querySelector("h2")?.textContent ||
+          element.closest("li")?.querySelector("b")?.textContent;
+        item = {
+          key: action,
+          kind: "button",
+          title: (context ? context + " · " : "") + element.textContent,
+        };
+      } else {
+        const f = element as Field,
+          key = fieldKey(f);
+        if (!key) continue;
+        const label = f.closest("label")?.cloneNode(true) as
+          HTMLElement | undefined;
+        label
+          ?.querySelectorAll("select,textarea,input")
+          .forEach((n) => n.remove());
+        item = {
+          key,
+          kind:
+            f instanceof HTMLSelectElement
+              ? "select"
+              : f instanceof HTMLInputElement
+                ? "check"
+                : "text",
+          title: label?.textContent?.trim() || key,
+          value: f instanceof HTMLInputElement ? String(f.checked) : f.value,
+        };
+        if (f instanceof HTMLSelectElement)
+          item.choices = Array.from(f.options, (o) => ({
+            value: o.value,
+            title: o.text,
+          }));
+      }
+      controls.set(item.key, { element, item });
+    }
+    return controls;
+  };
+  function publish() {
+    if (socket.readyState !== WebSocket.OPEN) return;
+    const i = info(),
+      state: Snapshot = {
+        type: "state",
+        context: i.context,
+        heading: i.title,
+        time: root.querySelector("#time")?.textContent || "",
+        cue: root.querySelector("#cue")?.textContent || "",
+        playlist: i.playlist,
+        items: [...items().values()].map((v) => v.item),
+      };
+    const payload = JSON.stringify(state);
+    if (payload !== previous) {
+      socket.send(payload);
+      previous = payload;
+    }
+  }
+  function connect() {
+    socket = new WebSocket(socketURL);
+    previous = "";
+    socket.onopen = () => socket.send(JSON.stringify({ type: "display" }));
+    socket.onmessage = (e) => {
+      const m = JSON.parse(e.data);
+      if (m.type === "pair") {
+        onCode(m.code);
+        publish();
+        return;
+      }
+      if (m.type !== "control" || m.context !== info().context) return;
+      const control = items().get(m.key);
+      if (!control) return;
+      const f = control.element;
+      if (f instanceof HTMLButtonElement) {
+        if (m.title === control.item.title) f.click();
+      } else if (f instanceof HTMLInputElement) {
+        f.checked = m.value === "true";
+        f.dispatchEvent(new Event("change", { bubbles: true }));
+      } else if (
+        f instanceof HTMLSelectElement ||
+        f instanceof HTMLTextAreaElement
+      ) {
+        f.value = String(m.value).slice(0, 2000);
+        f.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      publish();
+    };
+    socket.onclose = () => {
+      if (!stopped) {
+        onCode("");
+        setTimeout(() => {
+          if (!stopped) connect();
+        }, 1500);
+      }
+    };
+  }
+  connect();
+  const observer = new MutationObserver(publish);
+  observer.observe(root, { childList: true });
+  const timer = setInterval(publish, 450);
+  return () => {
+    stopped = true;
+    observer.disconnect();
+    clearInterval(timer);
+    socket.close();
+  };
+}
+export function phone(root: HTMLElement) {
+  root.innerHTML =
+    '<section class="shell handset"><small>RUMBLE JUNIOR</small><h1>Studio remote</h1><form id="pair-form"><label>Code on TV <input maxlength="8" required autocomplete="off" autocapitalize="characters" id="pair-code"></label><button>Pair</button></form><p id="connection" role="status"></p><div id="remote-panel" hidden><h2 id="remote-heading"></h2><strong id="remote-time"></strong><p id="remote-cue"></p><p><a id="soundtrack" target="_blank" rel="noopener">Open playlist in TIDAL ↗</a></p><div id="remote-controls"></div></div></section>';
+  const get = (id: string) => document.getElementById(id)!;
+  const field = get("pair-code") as HTMLInputElement;
+  field.value = (
+    location.hash.slice(1) ||
+    sessionStorage.getItem("studioCode") ||
+    ""
+  ).toUpperCase();
+  let ws: WebSocket | undefined,
+    version = "",
+    context = "",
+    attempt = 0;
+  const post = (key: string, title: string, value?: string) => {
+    if (ws?.readyState === WebSocket.OPEN)
+      ws.send(JSON.stringify({ type: "control", context, key, title, value }));
+  };
+  function render(s: Snapshot) {
+    get("remote-panel").hidden = false;
+    get("remote-heading").textContent = s.heading;
+    get("remote-time").textContent = s.time;
+    get("remote-cue").textContent = s.cue;
+    const link = get("soundtrack") as HTMLAnchorElement;
+    link.href = /^https:\/\/tidal\.com\//.test(s.playlist)
+      ? s.playlist
+      : "https://tidal.com";
+    const sig = JSON.stringify([s.context, s.items]);
+    if (sig === version) return;
+    version = sig;
+    context = s.context;
+    const box = get("remote-controls");
+    box.replaceChildren();
+    for (const item of s.items) {
+      if (item.kind === "button") {
+        const b = document.createElement("button");
+        b.textContent = item.title;
+        b.dataset.remote = item.key;
+        b.onclick = () => post(item.key, item.title);
+        box.append(b);
+        continue;
+      }
+      const label = document.createElement("label");
+      label.textContent = item.title + " ";
+      const f =
+        item.kind === "select"
+          ? document.createElement("select")
+          : item.kind === "text"
+            ? document.createElement("textarea")
+            : document.createElement("input");
+      if (f instanceof HTMLInputElement) {
+        f.type = "checkbox";
+        f.checked = item.value === "true";
+      } else {
+        if (f instanceof HTMLSelectElement)
+          for (const c of item.choices || [])
+            f.add(new Option(c.title, c.value));
+        f.value = item.value || "";
+      }
+      f.dataset.remote = item.key;
+      f.onchange = () =>
+        post(
+          item.key,
+          item.title,
+          f instanceof HTMLInputElement ? String(f.checked) : f.value,
+        );
+      label.append(f);
+      box.append(label);
+    }
+  }
+  function join() {
+    const code = field.value.trim().toUpperCase();
+    if (!/^[A-F0-9]{8}$/.test(code)) {
+      get("connection").textContent =
+        "Enter the eight characters shown on the TV.";
+      return;
+    }
+    const id = ++attempt;
+    ws?.close();
+    ws = new WebSocket(socketURL);
+    const active = ws;
+    let retry = true;
+    version = "";
+    get("connection").textContent = "Connecting…";
+    get("remote-panel").hidden = true;
+    ws.onopen = () => active.send(JSON.stringify({ type: "join", code }));
+    ws.onmessage = (e) => {
+      if (id !== attempt) return;
+      const m = JSON.parse(e.data);
+      if (m.type === "joined") {
+        sessionStorage.setItem("studioCode", code);
+        get("connection").textContent = "TV connected";
+      }
+      if (m.type === "state") render(m);
+      if (m.type === "unavailable") {
+        retry = false;
+        get("connection").textContent =
+          "Read the current code from the TV and pair again.";
+        get("remote-panel").hidden = true;
+        active.close();
+      }
+    };
+    ws.onclose = (e) => {
+      if (id !== attempt || !retry) return;
+      get("remote-panel").hidden = true;
+      get("connection").textContent = "TV disconnected";
+      if (e.reason !== "replaced")
+        setTimeout(() => {
+          if (id === attempt) join();
+        }, 1800);
+    };
+  }
+  get("pair-form").onsubmit = (e) => {
+    e.preventDefault();
+    join();
+  };
+  if (field.value) join();
+}
