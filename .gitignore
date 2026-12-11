@@ -1,0 +1,7 @@
+node_modules/
+dist/
+test-results/
+private/
+*.epub
+*.pdf
+.DS_Store
