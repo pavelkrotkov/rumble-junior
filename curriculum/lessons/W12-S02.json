@@ -16,14 +16,16 @@
     "pair",
     "reset",
     "teach",
-    "travel"
+    "travel",
+    "side"
   ],
   "review": [
     "choice",
     "jab",
     "reset",
     "teach",
-    "travel"
+    "travel",
+    "side"
   ],
   "equipment": [
     "clear floor",
@@ -165,11 +167,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "One finger means a jab in air. An open palm means stand still."
+          "cue": "Tap one imaginary dot with the lead glove, then reset.",
+          "exercise": "one"
         },
         {
           "seconds": 30,
-          "cue": "Listen before you move."
+          "cue": "One finger means a jab in air. An open palm means stand still.",
+          "exercise": "signal"
         }
       ]
     },

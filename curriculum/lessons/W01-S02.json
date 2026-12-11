@@ -156,11 +156,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Tap one imaginary dot with the lead glove, then reset."
+          "cue": "Face the same way and copy Dad’s ready shape.",
+          "exercise": "mirror"
         },
         {
           "seconds": 30,
-          "cue": "Bring the glove home."
+          "cue": "Tap one imaginary dot with the lead glove, then reset.",
+          "exercise": "one"
         }
       ]
     },

@@ -11,3 +11,5 @@ The URL/status catalogue is in sources.json. Private publisher PDFs stay outside
 - St Paul's coach Darren explicitly allows shadow practice in place of the bag. The bag station can always be done in the air.
 - DrillGrid and Paak are discovery tools. A drill catalogue or timer does not establish age suitability. Neither determines a child's workload.
 - For coach video evidence and selection limits see video-index.json. YouTube watch-page metadata and creator chapters are distinct from playback review.
+
+ESA Mission X is an additional youth movement reference. The publisher's own downloads of **Astro Agility Course** (2:03) and **Do a Spacewalk** (2:12) match the works listed on its educational YouTube channel. Parent and child can watch them whole for ideas about directional movement and animal walks. Their source URLs, rights and file hashes are in sources.json. Preserve the original films separately from the studio.

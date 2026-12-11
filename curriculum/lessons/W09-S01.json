@@ -164,11 +164,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Tap one imaginary dot with the lead glove, then reset."
+          "cue": "Trace a small lead-side hook in air and return.",
+          "exercise": "arc"
         },
         {
           "seconds": 30,
-          "cue": "Bring the glove home."
+          "cue": "Tap one imaginary dot with the lead glove, then reset.",
+          "exercise": "one"
         }
       ]
     },

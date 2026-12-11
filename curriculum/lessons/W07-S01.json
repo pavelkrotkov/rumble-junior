@@ -160,11 +160,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Slide your nose just past an imaginary window edge and return to centre."
+          "cue": "Face the same way and copy Dad’s ready shape.",
+          "exercise": "mirror"
         },
         {
           "seconds": 30,
-          "cue": "Eyes on the same spot."
+          "cue": "Slide your nose just past an imaginary window edge and return to centre.",
+          "exercise": "tilt"
         }
       ]
     },

@@ -163,11 +163,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Teach Dad one familiar glove shape beside the bag."
+          "cue": "Face the same way and copy Dad’s ready shape.",
+          "exercise": "mirror"
         },
         {
           "seconds": 30,
-          "cue": "Can you describe the finish?"
+          "cue": "Teach Dad one familiar glove shape beside the bag.",
+          "exercise": "coach"
         }
       ]
     },

@@ -158,11 +158,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Jab, hold your balance, cross, reset."
+          "cue": "Tap one imaginary dot with the lead glove, then reset.",
+          "exercise": "one"
         },
         {
           "seconds": 30,
-          "cue": "Keep the pause still."
+          "cue": "Jab, hold your balance, cross, reset.",
+          "exercise": "split"
         }
       ]
     },

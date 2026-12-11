@@ -7,7 +7,7 @@
     "date": "2026-12-11",
     "access": "200",
     "type": "manual",
-    "localPath": "private/canada.pdf",
+    "localPath": "Coaching manuals/canada.pdf",
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [
       "W01-S01",
@@ -38,7 +38,9 @@
     "notes": "Federation coach education. Section 6 prioritizes balance, coordination and agility through age nine. Use one observation per try.",
     "locator": "pp. 35–36, 42, 50, 73–77",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "National federation coaching reference",
+    "author": "Boxing Canada"
   },
   {
     "id": "workbook",
@@ -48,7 +50,7 @@
     "date": "2026-12-11",
     "access": "200",
     "type": "manual",
-    "localPath": "private/workbook.pdf",
+    "localPath": "Coaching manuals/workbook.pdf",
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [
       "W01-S01",
@@ -79,7 +81,9 @@
     "notes": "Coach preparation prompts for warm-up and basic technique. Planning aid rather than a child lesson script.",
     "locator": "pp. 15–18",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "National federation coaching reference",
+    "author": "Boxing Canada"
   },
   {
     "id": "england",
@@ -89,7 +93,7 @@
     "date": "2026-12-11",
     "access": "200",
     "type": "manual",
-    "localPath": "private/england.pdf",
+    "localPath": "Coaching manuals/england.pdf",
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [
       "W01-S01",
@@ -120,7 +124,9 @@
     "notes": "National governing body. Templates connect session objective to coaching and feedback. Most technical sections address wider ages.",
     "locator": "pp. 42, 48, 125–127, 133–135",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "National federation coaching reference",
+    "author": "England Boxing"
   },
   {
     "id": "infants",
@@ -161,7 +167,9 @@
     "notes": "Club lesson for a group. Adapt to side-by-side parent and child and remove forfeits.",
     "locator": "Animal warm-up; traffic lights; freeze dance",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Honour and Glory"
   },
   {
     "id": "hg",
@@ -174,10 +182,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Index mixes beginner, competitive and sparring plans. Its Junior Recreational Starter Session is identified specifically as ages 7–9.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Honour and Glory"
   },
   {
     "id": "foundation",
@@ -201,7 +211,9 @@
     "notes": "Club plan includes direction changes and guard checks. Use isolated short steps.",
     "locator": "Footwork patterns; stance and guard",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Honour and Glory"
   },
   {
     "id": "agility",
@@ -222,7 +234,9 @@
     "notes": "Group agility reference. Reduce space and pace for one child.",
     "locator": "Footwork session",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Honour and Glory"
   },
   {
     "id": "solo",
@@ -235,10 +249,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Six-station circuit includes mirror work and footwork cones. A brief self-check can replace an equipped group station.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Honour and Glory"
   },
   {
     "id": "choice",
@@ -279,7 +295,9 @@
     "notes": "Coach interview retrieved via web reader. Take turns leading and invite a choice at review.",
     "locator": "Voice, choice and journey",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Play Their Way"
   },
   {
     "id": "log",
@@ -320,7 +338,9 @@
     "notes": "Eyewitness adult account. Three floor then three bag rounds precede shorter blocks. Number cues and visible changes informed layout.",
     "locator": "Rounds 1–10",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Lauren Wolman"
   },
   {
     "id": "ostrom",
@@ -361,7 +381,9 @@
     "notes": "Adult instructor article, structured in ostrom-reference.json. Use changed prompts inside a round; child workload designed separately.",
     "locator": "Rounds 1–5",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Vital Proteins"
   },
   {
     "id": "rumble-channel",
@@ -374,10 +396,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Official publisher channel. Selected the two explicitly labelled home boxing and strength sessions.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Rumble Boxing"
   },
   {
     "id": "rumble-a",
@@ -390,10 +414,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Official title promises 30 minutes. Watch metadata gives 1,826 seconds. Opening introduces the instructor and boxing/strength format.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Rumble Boxing"
   },
   {
     "id": "rumble-b",
@@ -406,10 +432,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Publisher length 2,641 seconds. Adult conditioning format, no creator chapter list in the retrieved description.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Rumble Boxing"
   },
   {
     "id": "first",
@@ -450,7 +478,9 @@
     "notes": "Official format source. Adults switch sides in blocks. Use named stations and previews.",
     "locator": "First class description",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Rumble Boxing"
   },
   {
     "id": "classes",
@@ -491,7 +521,9 @@
     "notes": "Commercial class catalogue. Supports the two-station concept only.",
     "locator": "Class formats",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Rumble Boxing"
   },
   {
     "id": "jeffries-kids",
@@ -504,10 +536,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Teaching begins at 3:43; later material includes sparring. Parent index deliberately ends before that section.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Tony Jeffries"
   },
   {
     "id": "jeffries",
@@ -520,10 +554,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Creator description identifies an Olympic medallist and includes chapter boundaries. Final bag chapter is listed after the actual run time and was excluded.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Tony Jeffries"
   },
   {
     "id": "warrior",
@@ -536,10 +572,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "The creator describes six- and twelve-year-old demonstrators, mitts and background noise. Family modeling is relevant, partner-contact practice was excluded.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Warrior Academy"
   },
   {
     "id": "archive",
@@ -555,7 +593,9 @@
     "notes": "Mixed adult home exercise archive. Individual suitability requires review.",
     "locator": "Stay active collection",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "England Boxing"
   },
   {
     "id": "stpaul",
@@ -575,7 +615,9 @@
     "notes": "Club identifies straight-punch drill as adaptable to air practice.",
     "locator": "Coach Darren introduction",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "St Paul’s Boxing"
   },
   {
     "id": "lissenden",
@@ -591,7 +633,9 @@
     "notes": "Google Books confirms 192 pages, ISBN and non-contact fitness emphasis.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Hilary Lissenden"
   },
   {
     "id": "swope",
@@ -607,7 +651,9 @@
     "notes": "Catalogue confirms numbered youth drills; interior quality unverified.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Bob Swope"
   },
   {
     "id": "marksman",
@@ -623,7 +669,9 @@
     "notes": "Challenge page; product quality unverified.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Marksman Boxing"
   },
   {
     "id": "wake",
@@ -639,7 +687,9 @@
     "notes": "Visible syllabus includes primary-school games and adult fatigue drills. Selective parent reference.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "WakeSportsCoaching"
   },
   {
     "id": "sweat",
@@ -655,7 +705,9 @@
     "notes": "General youth classes, no verified boxing progression.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Studio SWEAT"
   },
   {
     "id": "grid",
@@ -668,10 +720,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Public session builder, round timer and discovery index. Useful for comparing how drills are grouped; user submissions vary.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "DrillGrid"
   },
   {
     "id": "grid-solo",
@@ -684,10 +738,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Equipment selector and solo-drill loader suggest equipment-aware substitution. Dynamic catalogue content depends on scripting.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "DrillGrid"
   },
   {
     "id": "grid-drills",
@@ -700,10 +756,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "The catalogue advertises 257 drills at the audit date. No bulk reuse rights established.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "DrillGrid"
   },
   {
     "id": "grid-timer",
@@ -716,10 +774,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Standalone round timer and stop confirmation. Work/rest controls are relevant; it supplies no developmental progression.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "DrillGrid"
   },
   {
     "id": "paak",
@@ -732,10 +792,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Age-group selector, do/avoid suggestions and session generator. Supplementary product rather than governing-body guidance.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Paak"
   },
   {
     "id": "reveal",
@@ -748,10 +810,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "MIT JavaScript. Matching data attributes connect slide transitions. An independent slide lifecycle would duplicate player timing.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Hakim El Hattab"
   },
   {
     "id": "auto",
@@ -764,10 +828,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Per-slide automatic timing is documented. Repetition caps and held media still require application state.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "reveal.js"
   },
   {
     "id": "media",
@@ -780,10 +846,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Presentation media controls and automatic playback are useful design comparators. The studio handles buffering in a dedicated player.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "reveal.js"
   },
   {
     "id": "coach",
@@ -796,10 +864,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "MIT JS with tests. speech.js enumerates recordable phrases; illustrates the maintenance cost of sound files as exercise names evolve.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Ashwin Raghavan"
   },
   {
     "id": "coach-live",
@@ -812,10 +882,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Working public workout application reference; its plans and demonstrations were not copied.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Ashwin Raghavan"
   },
   {
     "id": "crosswatch",
@@ -828,10 +900,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "MIT Dart. Workout schema recursively nests sets and distinguishes time and reps. Appropriate reference for typed intervals.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Crosswatch"
   },
   {
     "id": "player",
@@ -844,10 +918,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Readme explicitly documents external media timemarks, reps and countdowns. GitHub did not identify a root license.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Siphon880gh"
   },
   {
     "id": "tidal",
@@ -860,10 +936,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Official SDK overview describes preview playback in third-party apps. Separate official playback chosen.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "TIDAL"
   },
   {
     "id": "duck",
@@ -876,10 +954,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "macOS audio routing and per-application controls. Integration was not installed or tested.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Background Music"
   },
   {
     "id": "tv",
@@ -892,10 +972,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Official year-specific web-engine matrix. Local desktop Chrome is the verified first target.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Samsung"
   },
   {
     "id": "tv-general",
@@ -908,10 +990,12 @@
     "localPath": null,
     "rights": "Reference/link only. No third-party assets distributed.",
     "sessions": [],
-    "notes": "Supporting reference; see architecture, video index or source notes. No direct lesson prescription.",
+    "notes": "Model-year/general system capability tables. Verify the actual device before native deployment.",
     "locator": "",
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Samsung"
   },
   {
     "id": "long",
@@ -927,6 +1011,104 @@
     "notes": "Olympic boxing medallist. Chapter-based parent preview clips only.",
     "sessions": [],
     "age": "Parent reference; adaptation required",
-    "limitation": "No license to republish inferred from public access."
+    "limitation": "No license to republish inferred from public access.",
+    "quality": "See source-specific assessment in notes",
+    "author": "Tony Jeffries"
+  },
+  {
+    "id": "astro-agility-course-mission-x",
+    "title": "Astro Agility Course Mission X",
+    "organization": "European Space Agency / John McFall",
+    "url": "https://www.esa.int/media/astro-agility-course-mission-x",
+    "youtube": "https://www.youtube.com/watch?v=TnqcAXosnZo",
+    "download": "https://media.esa.int/legacy/delivery/public/videos/2026/04/006/2604_006_AR_EN.mp4?dl",
+    "date": "2026-12-11",
+    "access": "200; downloaded from publisher; ffprobe and SHA-256 verified",
+    "type": "Video",
+    "localPath": "Video references/astro-agility-course-mission-x.mp4",
+    "rights": "ESA Standard Licence. Private educational reference, intact with credits. Includes third-party material.",
+    "locator": "Full film; 122.717007 seconds",
+    "age": "Young learners with parent",
+    "notes": "Directional travel around markers. Walk the pattern and allow rest.",
+    "sessions": [],
+    "limitation": "Supplemental family reference; keep separate from the workout presentation.",
+    "sha256": "b70e9f3472b92516c3ad8f8cec74e612195f07f2e1512bec3e5ead58616c81ac",
+    "quality": "See source-specific assessment in notes",
+    "author": "European Space Agency / John McFall"
+  },
+  {
+    "id": "do-a-spacewalk-mission-x",
+    "title": "Do A Spacewalk Mission X",
+    "organization": "European Space Agency / John McFall",
+    "url": "https://www.esa.int/media/do-a-spacewalk-mission-x",
+    "youtube": "https://www.youtube.com/watch?v=3zqjyXZ4bqo",
+    "download": "https://media.esa.int/legacy/delivery/public/videos/2026/04/013/2604_013_AR_EN.mp4?dl",
+    "date": "2026-12-11",
+    "access": "200; downloaded from publisher; ffprobe and SHA-256 verified",
+    "type": "Video",
+    "localPath": "Video references/do-a-spacewalk-mission-x.mp4",
+    "rights": "ESA Standard Licence. Private educational reference, intact with credits. Includes third-party material.",
+    "locator": "Full film; 132.190998 seconds",
+    "age": "Young learners with parent",
+    "notes": "Parent reference for bear and crab movement games. Use the easier options in the lesson.",
+    "sessions": [],
+    "limitation": "Supplemental family reference; keep separate from the workout presentation.",
+    "sha256": "5cb04932f9db77e6cc228f0a220380462a6237167c4124e6d657e7479314c286",
+    "quality": "See source-specific assessment in notes",
+    "author": "European Space Agency / John McFall"
+  },
+  {
+    "id": "openhiit",
+    "title": "OpenHIIT",
+    "author": "a-mabe",
+    "organization": "a-mabe",
+    "url": "https://github.com/a-mabe/OpenHIIT",
+    "notes": "MIT Flutter timer; recent updates and integration tests.",
+    "date": "2026-12-11",
+    "access": "Verified public source",
+    "type": "Reference",
+    "localPath": null,
+    "rights": "Link only",
+    "locator": "Overview",
+    "sessions": [],
+    "age": "Parent reference",
+    "quality": "Primary source",
+    "limitation": "Snapshot at access date"
+  },
+  {
+    "id": "tidal-terms",
+    "title": "Developer terms 3.0",
+    "author": "TIDAL",
+    "organization": "TIDAL",
+    "url": "https://developer.tidal.com/documentation/guidelines/guidelines-developer-terms-3_0",
+    "notes": "Official embeds have distinct subscriber playback provisions. Terms restrict synchronizing developer content with visual output.",
+    "date": "2026-12-11",
+    "access": "Verified public source",
+    "type": "Reference",
+    "localPath": null,
+    "rights": "Link only",
+    "locator": "Overview",
+    "sessions": [],
+    "age": "Parent reference",
+    "quality": "Primary source",
+    "limitation": "Snapshot at access date"
+  },
+  {
+    "id": "chase",
+    "title": "Composer playlist",
+    "author": "Chase Bethea",
+    "organization": "Chase Bethea",
+    "url": "https://chasebethea.com/my-official-tidal-curated-playlist/",
+    "notes": "Composer supplied the TIDAL playlist link for music that inspired his work.",
+    "date": "2026-12-11",
+    "access": "Verified public source",
+    "type": "Reference",
+    "localPath": null,
+    "rights": "Link only",
+    "locator": "Overview",
+    "sessions": [],
+    "age": "Parent reference",
+    "quality": "Primary source",
+    "limitation": "Snapshot at access date"
   }
 ]

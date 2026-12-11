@@ -163,11 +163,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "One finger means a jab in air. An open palm means stand still."
+          "cue": "Parent says one. Answer with one light tap after the call ends.",
+          "exercise": "echo"
         },
         {
           "seconds": 30,
-          "cue": "Listen before you move."
+          "cue": "One finger means a jab in air. An open palm means stand still.",
+          "exercise": "signal"
         }
       ]
     },

@@ -159,11 +159,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Slide sideways beside the bag, stop, then jab in air."
+          "cue": "Beside the bag, step onto two imaginary rails and freeze.",
+          "exercise": "home"
         },
         {
           "seconds": 30,
-          "cue": "Keep a lane between your feet."
+          "cue": "Slide sideways beside the bag, stop, then jab in air.",
+          "exercise": "edge"
         }
       ]
     },

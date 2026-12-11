@@ -44,18 +44,18 @@
     {
       "type": "video",
       "seconds": 24,
-      "exercise": "echo",
+      "exercise": "three",
       "video": "studio-W03-S02"
     },
     {
       "type": "practice",
       "seconds": 66,
-      "exercise": "echo"
+      "exercise": "three"
     },
     {
       "type": "practice",
       "seconds": 60,
-      "exercise": "echo",
+      "exercise": "three",
       "reps": 3
     },
     {
@@ -160,11 +160,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Jab, hold your balance, cross, reset."
+          "cue": "Touch the same spot twice with the lead glove, returning between taps.",
+          "exercise": "double"
         },
         {
           "seconds": 30,
-          "cue": "Keep the pause still."
+          "cue": "Jab, hold your balance, cross, reset.",
+          "exercise": "split"
         }
       ]
     },

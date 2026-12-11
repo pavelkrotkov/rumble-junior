@@ -166,11 +166,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Choose a straight pair or a single jab, then move one step."
+          "cue": "Tap one imaginary dot with the lead glove, then reset.",
+          "exercise": "one"
         },
         {
           "seconds": 30,
-          "cue": "Tell Dad the plan first."
+          "cue": "Choose a straight pair or a single jab, then move one step.",
+          "exercise": "route"
         }
       ]
     },

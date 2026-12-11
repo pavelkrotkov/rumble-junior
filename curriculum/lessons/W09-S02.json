@@ -167,11 +167,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Draw a lead arc, reset, then a rear arc in air."
+          "cue": "Trace a small rising lead-hand curve in air.",
+          "exercise": "scoop"
         },
         {
           "seconds": 30,
-          "cue": "Stand tall after each shape."
+          "cue": "Draw a lead arc, reset, then a rear arc in air.",
+          "exercise": "blend"
         }
       ]
     },

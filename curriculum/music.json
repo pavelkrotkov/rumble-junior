@@ -1,6 +1,11 @@
 {
   "studio": {
-    "title": "Instrumental beats",
+    "title": "Curated by Chase Bethea",
+    "provider": "TIDAL",
+    "playlistUrl": "https://tidal.com/browse/playlist/037e2205-14e3-44fc-9b7c-a811ec2dc58f"
+  },
+  "cooldown": {
+    "title": "Lofi Girl \u00b7 beats to relax/study to",
     "playlistUrl": "https://tidal.com/browse/playlist/38159387-44b5-42c4-bc5b-72efdf020608",
     "provider": "TIDAL"
   }

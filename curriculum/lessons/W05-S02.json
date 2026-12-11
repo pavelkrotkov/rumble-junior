@@ -46,18 +46,18 @@
     {
       "type": "video",
       "seconds": 24,
-      "exercise": "split",
+      "exercise": "trio",
       "video": "studio-W05-S02"
     },
     {
       "type": "practice",
       "seconds": 66,
-      "exercise": "split"
+      "exercise": "trio"
     },
     {
       "type": "practice",
       "seconds": 60,
-      "exercise": "split",
+      "exercise": "trio",
       "reps": 3
     },
     {
@@ -162,11 +162,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "In air trace jab, cross, lead hook, with a pause between shapes."
+          "cue": "Trace a small lead-side hook in air and return.",
+          "exercise": "arc"
         },
         {
           "seconds": 30,
-          "cue": "Keep the arc small."
+          "cue": "In air trace jab, cross, lead hook, with a pause between shapes.",
+          "exercise": "trio"
         }
       ]
     },

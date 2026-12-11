@@ -158,11 +158,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Take a step, park both feet and trace one jab."
+          "cue": "Face the same way and copy Dad’s ready shape.",
+          "exercise": "mirror"
         },
         {
           "seconds": 30,
-          "cue": "Feet finish before the glove starts."
+          "cue": "Take a step, park both feet and trace one jab.",
+          "exercise": "walk"
         }
       ]
     },

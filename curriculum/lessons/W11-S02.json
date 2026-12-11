@@ -50,18 +50,18 @@
     {
       "type": "video",
       "seconds": 24,
-      "exercise": "route",
+      "exercise": "signal",
       "video": "studio-W11-S02"
     },
     {
       "type": "practice",
       "seconds": 66,
-      "exercise": "route"
+      "exercise": "signal"
     },
     {
       "type": "practice",
       "seconds": 60,
-      "exercise": "route",
+      "exercise": "signal",
       "reps": 3
     },
     {
@@ -166,11 +166,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "One finger means a jab in air. An open palm means stand still."
+          "cue": "One finger means a jab in air. An open palm means stand still.",
+          "exercise": "signal"
         },
         {
           "seconds": 30,
-          "cue": "Listen before you move."
+          "cue": "One finger means a jab in air. An open palm means stand still.",
+          "exercise": "signal"
         }
       ]
     },

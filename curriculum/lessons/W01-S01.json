@@ -152,11 +152,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Face the same way and copy Dad’s ready shape."
+          "cue": "Beside the bag, step onto two imaginary rails and freeze.",
+          "exercise": "home"
         },
         {
           "seconds": 30,
-          "cue": "Let your shoulders soften."
+          "cue": "Face the same way and copy Dad’s ready shape.",
+          "exercise": "mirror"
         }
       ]
     },

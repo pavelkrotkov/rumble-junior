@@ -47,18 +47,18 @@
     {
       "type": "video",
       "seconds": 24,
-      "exercise": "arc",
+      "exercise": "blend",
       "video": "studio-W06-S02"
     },
     {
       "type": "practice",
       "seconds": 66,
-      "exercise": "arc"
+      "exercise": "blend"
     },
     {
       "type": "practice",
       "seconds": 60,
-      "exercise": "arc",
+      "exercise": "blend",
       "reps": 3
     },
     {
@@ -163,11 +163,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "In air trace jab, cross, lead hook, with a pause between shapes."
+          "cue": "Draw a compact rear hook in air and freeze in balance.",
+          "exercise": "reararc"
         },
         {
           "seconds": 30,
-          "cue": "Keep the arc small."
+          "cue": "In air trace jab, cross, lead hook, with a pause between shapes.",
+          "exercise": "trio"
         }
       ]
     },

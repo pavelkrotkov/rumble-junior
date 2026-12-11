@@ -157,11 +157,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Turn gently on the rear foot and trace a straight line in air."
+          "cue": "Tap one imaginary dot with the lead glove, then reset.",
+          "exercise": "one"
         },
         {
           "seconds": 30,
-          "cue": "Can both feet support the finish?"
+          "cue": "Turn gently on the rear foot and trace a straight line in air.",
+          "exercise": "two"
         }
       ]
     },

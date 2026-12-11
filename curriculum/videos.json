@@ -10,7 +10,22 @@
     "exercise": "home",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "guard"
+    ],
+    "animation": {
+      "title": "Stand on two tracks",
+      "cues": [
+        "Build your stance",
+        "Hands home"
+      ],
+      "actions": [
+        "set",
+        "guard",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W01-S02",
@@ -23,7 +38,21 @@
     "exercise": "one",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab"
+    ],
+    "animation": {
+      "title": "A single lead touch",
+      "cues": [
+        "Reach gently",
+        "Back to guard"
+      ],
+      "actions": [
+        "1",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W02-S01",
@@ -36,7 +65,21 @@
     "exercise": "two",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "cross"
+    ],
+    "animation": {
+      "title": "Find the rear side",
+      "cues": [
+        "Turn together",
+        "Return to base"
+      ],
+      "actions": [
+        "2",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W02-S02",
@@ -49,7 +92,23 @@
     "exercise": "split",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross"
+    ],
+    "animation": {
+      "title": "Build two beats",
+      "cues": [
+        "Lead, then rear",
+        "Pause in balance"
+      ],
+      "actions": [
+        "1",
+        "2",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W03-S01",
@@ -62,7 +121,24 @@
     "exercise": "walk",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "travel",
+      "jab"
+    ],
+    "animation": {
+      "title": "Travel on two tracks",
+      "cues": [
+        "Near foot first",
+        "Settle, then reach"
+      ],
+      "actions": [
+        "F",
+        "reset",
+        "1",
+        "B"
+      ]
+    }
   },
   {
     "id": "studio-W03-S02",
@@ -72,10 +148,27 @@
     "src": "/films/W03-S02.mp4",
     "start": 0,
     "end": 24,
-    "exercise": "echo",
+    "exercise": "three",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross"
+    ],
+    "animation": {
+      "title": "Two dots and a finish",
+      "cues": [
+        "Bring each glove home",
+        "Finish together"
+      ],
+      "actions": [
+        "1",
+        "1",
+        "2",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W04-S01",
@@ -88,7 +181,24 @@
     "exercise": "edge",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "side",
+      "jab"
+    ],
+    "animation": {
+      "title": "Open a lane",
+      "cues": [
+        "Near foot moves first",
+        "Keep your stance"
+      ],
+      "actions": [
+        "L",
+        "reset",
+        "1",
+        "R"
+      ]
+    }
   },
   {
     "id": "studio-W04-S02",
@@ -98,10 +208,28 @@
     "src": "/films/W04-S02.mp4",
     "start": 0,
     "end": 24,
-    "exercise": "walk",
+    "exercise": "edge",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "travel",
+      "side",
+      "jab"
+    ],
+    "animation": {
+      "title": "Turn the corner",
+      "cues": [
+        "One direction at a time",
+        "Park before the jab"
+      ],
+      "actions": [
+        "F",
+        "L",
+        "reset",
+        "1"
+      ]
+    }
   },
   {
     "id": "studio-W05-S01",
@@ -114,7 +242,21 @@
     "exercise": "arc",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "hook"
+    ],
+    "animation": {
+      "title": "Draw a small crescent",
+      "cues": [
+        "Short arc in air",
+        "Quiet finish"
+      ],
+      "actions": [
+        "3",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W05-S02",
@@ -124,10 +266,28 @@
     "src": "/films/W05-S02.mp4",
     "start": 0,
     "end": 24,
-    "exercise": "split",
+    "exercise": "trio",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross",
+      "hook"
+    ],
+    "animation": {
+      "title": "Three shapes in air",
+      "cues": [
+        "Straight, straight, arc",
+        "Gloves home"
+      ],
+      "actions": [
+        "1",
+        "2",
+        "3",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W06-S01",
@@ -140,7 +300,21 @@
     "exercise": "reararc",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "rearhook"
+    ],
+    "animation": {
+      "title": "Mirror the crescent",
+      "cues": [
+        "Rear side draws in air",
+        "Lead glove stays home"
+      ],
+      "actions": [
+        "4",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W06-S02",
@@ -150,10 +324,27 @@
     "src": "/films/W06-S02.mp4",
     "start": 0,
     "end": 24,
-    "exercise": "arc",
+    "exercise": "blend",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "hook",
+      "rearhook"
+    ],
+    "animation": {
+      "title": "Take turns drawing",
+      "cues": [
+        "Reset between arcs",
+        "Name the side"
+      ],
+      "actions": [
+        "3",
+        "reset",
+        "4",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W07-S01",
@@ -166,7 +357,23 @@
     "exercise": "tilt",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "slip"
+    ],
+    "animation": {
+      "title": "Peek out the window",
+      "cues": [
+        "Tiny shift",
+        "Come to centre"
+      ],
+      "actions": [
+        "sl",
+        "reset",
+        "sr",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W07-S02",
@@ -176,10 +383,27 @@
     "src": "/films/W07-S02.mp4",
     "start": 0,
     "end": 24,
-    "exercise": "edge",
+    "exercise": "tilt",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "slip",
+      "side"
+    ],
+    "animation": {
+      "title": "Shift or step?",
+      "cues": [
+        "Head shifts; feet stay",
+        "Step when called"
+      ],
+      "actions": [
+        "sl",
+        "reset",
+        "L",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W08-S01",
@@ -192,7 +416,25 @@
     "exercise": "exit",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross",
+      "travel"
+    ],
+    "animation": {
+      "title": "Park, tap, travel",
+      "cues": [
+        "Finish both taps",
+        "Then step back"
+      ],
+      "actions": [
+        "1",
+        "2",
+        "reset",
+        "B"
+      ]
+    }
   },
   {
     "id": "studio-W08-S02",
@@ -205,7 +447,24 @@
     "exercise": "route",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "side"
+    ],
+    "animation": {
+      "title": "Pick a route",
+      "cues": [
+        "Say it first",
+        "Travel after the hands"
+      ],
+      "actions": [
+        "1",
+        "reset",
+        "L",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W09-S01",
@@ -218,7 +477,21 @@
     "exercise": "scoop",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "upper"
+    ],
+    "animation": {
+      "title": "Lift a ribbon",
+      "cues": [
+        "Small rising curve in air",
+        "Finish close"
+      ],
+      "actions": [
+        "5",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W09-S02",
@@ -231,7 +504,24 @@
     "exercise": "rearscoop",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "rearupper",
+      "upper"
+    ],
+    "animation": {
+      "title": "Match the ribbons",
+      "cues": [
+        "Rear glove rises",
+        "Pause at home"
+      ],
+      "actions": [
+        "6",
+        "reset",
+        "5",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W10-S01",
@@ -244,7 +534,25 @@
     "exercise": "arc",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "hook",
+      "upper"
+    ],
+    "animation": {
+      "title": "Three different paths",
+      "cues": [
+        "Straight, level, rising",
+        "Name each finish"
+      ],
+      "actions": [
+        "1",
+        "3",
+        "5",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W10-S02",
@@ -257,7 +565,25 @@
     "exercise": "trio",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross",
+      "hook"
+    ],
+    "animation": {
+      "title": "Build a phrase",
+      "cues": [
+        "Choose two shapes",
+        "Reset together"
+      ],
+      "actions": [
+        "1",
+        "2",
+        "reset",
+        "3"
+      ]
+    }
   },
   {
     "id": "studio-W11-S01",
@@ -270,7 +596,23 @@
     "exercise": "signal",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab"
+    ],
+    "animation": {
+      "title": "Wait for the signal",
+      "cues": [
+        "Listen for one or hold",
+        "Hold is a good answer"
+      ],
+      "actions": [
+        "hold",
+        "1",
+        "hold",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W11-S02",
@@ -280,10 +622,27 @@
     "src": "/films/W11-S02.mp4",
     "start": 0,
     "end": 24,
-    "exercise": "route",
+    "exercise": "signal",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross"
+    ],
+    "animation": {
+      "title": "Run the radio",
+      "cues": [
+        "Call then copy",
+        "Trade places"
+      ],
+      "actions": [
+        "1",
+        "hold",
+        "2",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W12-S01",
@@ -296,7 +655,24 @@
     "exercise": "coach",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "guard"
+    ],
+    "animation": {
+      "title": "Teach one finish",
+      "cues": [
+        "Point out the lead glove",
+        "Dad copies you"
+      ],
+      "actions": [
+        "1",
+        "reset",
+        "guard",
+        "reset"
+      ]
+    }
   },
   {
     "id": "studio-W12-S02",
@@ -309,7 +685,25 @@
     "exercise": "route",
     "fallback": "/cards/bag.svg",
     "age": 7,
-    "description": "Original silent motion diagram and parent-led imitation."
+    "description": "Original silent motion diagram and parent-led imitation.",
+    "prerequisites": [
+      "jab",
+      "cross",
+      "side"
+    ],
+    "animation": {
+      "title": "Show your favourite",
+      "cues": [
+        "Plan, practise, explain",
+        "Choose it together"
+      ],
+      "actions": [
+        "1",
+        "2",
+        "reset",
+        "L"
+      ]
+    }
   },
   {
     "id": "coach-stance",

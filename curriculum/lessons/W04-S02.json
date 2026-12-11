@@ -46,18 +46,18 @@
     {
       "type": "video",
       "seconds": 24,
-      "exercise": "walk",
+      "exercise": "edge",
       "video": "studio-W04-S02"
     },
     {
       "type": "practice",
       "seconds": 66,
-      "exercise": "walk"
+      "exercise": "edge"
     },
     {
       "type": "practice",
       "seconds": 60,
-      "exercise": "walk",
+      "exercise": "edge",
       "reps": 3
     },
     {
@@ -162,11 +162,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Jab, hold your balance, cross, reset."
+          "cue": "Slide sideways beside the bag, stop, then jab in air.",
+          "exercise": "edge"
         },
         {
           "seconds": 30,
-          "cue": "Keep the pause still."
+          "cue": "Jab, hold your balance, cross, reset.",
+          "exercise": "split"
         }
       ]
     },

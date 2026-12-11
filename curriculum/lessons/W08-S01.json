@@ -162,11 +162,13 @@
       "substeps": [
         {
           "seconds": 30,
-          "cue": "Trace a straight pair, settle, step back and rebuild your guard."
+          "cue": "Place one light jab and one cross, then pause.",
+          "exercise": "pair"
         },
         {
           "seconds": 30,
-          "cue": "Hands first, then feet."
+          "cue": "Trace a straight pair, settle, step back and rebuild your guard.",
+          "exercise": "exit"
         }
       ]
     },

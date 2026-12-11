@@ -1,0 +1,181 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^W[0-9]{2}-S0[12]$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "week": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "session": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "targetAge": {
+      "const": 7
+    },
+    "music": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "introduces": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "review": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "assessment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "coach": {
+      "type": "string",
+      "minLength": 1
+    },
+    "easier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "harder": {
+      "type": "string",
+      "minLength": 1
+    },
+    "segments": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "enum": [
+              "warmup",
+              "video",
+              "practice",
+              "bag",
+              "floor",
+              "rest",
+              "transition",
+              "game",
+              "cooldown",
+              "assessment"
+            ]
+          },
+          "seconds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 180
+          },
+          "exercise": {
+            "type": "string",
+            "minLength": 1
+          },
+          "video": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reps": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8
+          },
+          "cue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "substeps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "cue": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "exercise": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "seconds",
+                "cue"
+              ]
+            }
+          }
+        },
+        "required": [
+          "type",
+          "seconds"
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "title",
+    "week",
+    "session",
+    "targetAge",
+    "music",
+    "objective",
+    "introduces",
+    "prerequisites",
+    "review",
+    "equipment",
+    "assessment",
+    "coach",
+    "easier",
+    "harder",
+    "segments"
+  ]
+}

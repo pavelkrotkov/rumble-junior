@@ -7,3 +7,5 @@ Defer all five purchases for the pilot.
 - Marksman. The product page returned a challenge page. Insufficient preview evidence to recommend spending.
 - WakeSportsCoaching. The visible syllabus contains primary-school games, footwork and technique checkers. Many activities assume groups, pads or high intensity. Revisit only if the family particularly wants more games.
 - Studio SWEAT. A broad younger-kids class catalogue could add follow-along variety, but it does not establish a sequential non-contact boxing course.
+
+The supplied book's navigation was checked locally. Chapters 4–5 cover setup and preparation, 7–13 cover stance through shadow and bag work, and sample sessions follow chapter 23. Those are useful adult-reference bookmarks. The federation guidance governs child workload.

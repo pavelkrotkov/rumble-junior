@@ -1,0 +1,9 @@
+# Research and remaining evidence
+
+Every URL supplied in the brief was requested. research/sources.json records HTTP access, source identity, relevance, limitations, sessions and private reference locations. A successful HTTP response is not a playback test. The Play Their Way article was readable through the web reader after its direct endpoint returned 403. Marksman's product page returned a challenge.
+
+The Canadian reference and workbook and the England handbook all opened as PDFs. England's handbook includes example plans on PDF pp. 125–127. The five adult Ostrom rounds have a structured format record. The first-timers description and the historical log group bag/floor stations in blocks. Each child session deliberately switches stations more often.
+
+The YouTube catalogue contains 20 timestamp windows, including adult format and parent-only material. Boundaries come from creator chapters where available. The 30-minute official Rumble film is 30:26; the advertised 45-minute one is 44:01. Their publisher descriptions confirm boxing and strength. A complete timestamp-by-timestamp exercise and transition transcript for either adult video remains unverified. Source metadata cannot certify audio clarity or direct child suitability. The default curriculum provides 24 original, silent schematic films and a live parent demonstration. Five optional coach windows use the official iframe player. See research/video-index.json.
+
+For future audits, open the original source in the intended browser. Watch the full chosen window including its boundaries. Check distractions, ad interruptions, language, camera visibility of the feet, clarity of the cue and suitability for this child. Test embed, pause, replay and Next on the target connection. Record the date and review in the index. When online media is unsuitable, use the built-in film.
