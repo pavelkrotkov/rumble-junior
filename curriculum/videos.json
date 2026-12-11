@@ -310,5 +310,70 @@
     "fallback": "/cards/bag.svg",
     "age": 7,
     "description": "Original silent motion diagram and parent-led imitation."
+  },
+  {
+    "id": "coach-stance",
+    "title": "Tony Jeffries · stance and movement",
+    "creator": "Tony Jeffries",
+    "kind": "youtube",
+    "src": "jhcIjFgz2bI",
+    "start": 43,
+    "end": 90,
+    "exercise": "home",
+    "fallback": "/cards/bag.svg",
+    "age": "Parent preview",
+    "description": "Creator chapter opening; preview the full window before choosing."
+  },
+  {
+    "id": "coach-lead",
+    "title": "Tony Jeffries · basic punches",
+    "creator": "Tony Jeffries",
+    "kind": "youtube",
+    "src": "jhcIjFgz2bI",
+    "start": 90,
+    "end": 125,
+    "exercise": "one",
+    "fallback": "/cards/bag.svg",
+    "age": "Parent preview",
+    "description": "Creator chapter opening; preview the full window before choosing."
+  },
+  {
+    "id": "coach-travel",
+    "title": "Tony Jeffries · movement chapter",
+    "creator": "Tony Jeffries",
+    "kind": "youtube",
+    "src": "D8DouKeOkfI",
+    "start": 403,
+    "end": 438,
+    "exercise": "walk",
+    "fallback": "/cards/bag.svg",
+    "age": "Parent preview",
+    "description": "Creator chapter opening; preview the full window before choosing."
+  },
+  {
+    "id": "coach-pair",
+    "title": "Tony Jeffries · combination chapter",
+    "creator": "Tony Jeffries",
+    "kind": "youtube",
+    "src": "D8DouKeOkfI",
+    "start": 1586,
+    "end": 1621,
+    "exercise": "split",
+    "fallback": "/cards/bag.svg",
+    "age": "Parent preview",
+    "description": "Creator chapter opening; preview the full window before choosing."
+  },
+  {
+    "id": "coach-slip",
+    "title": "Tony Jeffries · movement and combinations",
+    "creator": "Tony Jeffries",
+    "kind": "youtube",
+    "src": "jhcIjFgz2bI",
+    "start": 170,
+    "end": 205,
+    "exercise": "tilt",
+    "fallback": "/cards/bag.svg",
+    "age": "Parent preview",
+    "description": "Creator chapter opening; preview the full window before choosing."
   }
 ]
