@@ -1,6 +1,7 @@
 # Rumble Junior
 
-**Wireless gym setup:** Open **/tv** on the basement display and **/remote** on the iPhone. The phone controls lessons and opens the official TIDAL playlist. Each exercise now has its own looping movement demonstration. [Setup and playback controls](docs/wireless.md).
+**For the basement TV and direct iPhone music controls**, use the iMac launcher and mirror its studio window to the TV. [iMac setup and TV audio](docs/imac.md).
+
 
 A parent-led home boxing and movement studio for a seven-year-old. The 24 lessons alternate a bag or air station with movement games. Each baseline lesson runs 21 minutes. The Mac runs the workout locally and can display it on a television over HDMI.
 

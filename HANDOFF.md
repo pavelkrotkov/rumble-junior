@@ -1,8 +1,9 @@
 # Rumble Junior · handoff
 
-**Wireless gym setup:** Open **/tv** on the basement display and **/remote** on the iPhone. The phone controls lessons and opens the official TIDAL playlist. Each exercise now has its own looping movement demonstration. [Setup and playback controls](docs/wireless.md).
+**For the basement TV and direct iPhone music controls**, use the iMac launcher and mirror its studio window to the TV. [iMac setup and TV audio](docs/imac.md).
 
-## Use it today
+
+## Developer checkout
 
 The local checkout is `~/dev/rumble-junior`. The `~/Projects/RumbleJunior` alias points to that checkout. Public source is at [pavelkrotkov/rumble-junior](https://github.com/pavelkrotkov/rumble-junior). The private family archive is `/Volumes/MacWD4/My Documents/Rumble Junior/`; open **START HERE.html** for its clickable index.
 
@@ -18,7 +19,7 @@ Use [the studio](http://127.0.0.1:4173). For edits run `npm run dev`. Once depen
 ## Contents
 
 - 12 weeks, two 21-minute sessions each. The 64 drills and 15 skill records cover stance and guard, straight hands, controlled steps, optional arcs in air, small defensive movement, games and parent-led assessment. See [lesson objectives](curriculum/overview.md) and [readiness guidance](docs/parent-guide.md).
-- TypeScript and Vite, native DOM/CSS, independent monotonic clock, Ajv schema plus cross-reference checks, browser speech and Web Audio, local H.264 and the official YouTube iframe API. No runtime backend. Four main screens and a local coach journal.
+- TypeScript and Vite, native DOM/CSS, independent monotonic clock, Ajv schema plus cross-reference checks, browser speech and Web Audio, local H.264 and the official YouTube iframe API. A local Node server relays paired remote commands. Four main screens and a local coach journal.
 - Start **W01-S01 Find your tracks** for a first session. Use **W09-S01 Lift the ribbon** to try the advanced presentation. The parent must enable prerequisite skills for the advanced exercise to appear. Preview reflects substitutions and custom durations.
 - Three federation PDFs, the supplied EPUB, two intact ESA films, and copies of 24 original diagrams are in the private archive. Research records cover all brief URLs and additional sources. Twenty external windows are indexed for parent evaluation. Five coach windows can be selected inside matching lesson previews. The local illustrated clips are available for all sessions.
 - TIDAL opens separately using the linked game-music playlist. Music volume and pausing are manual. No API secret, automatic ducking or adaptive music is required. [Music and limitations](docs/tidal-integration.md)

@@ -26,10 +26,7 @@ test("phone controls the independent TV including preview, workouts, notes and r
     await expect(phone.locator("#pair-form")).toBeHidden();
     await control("round").selectOption("45");
     await expect(tv.locator("#round")).toHaveValue("45");
-    await expect(phone.locator("#soundtrack")).toHaveAttribute(
-      "href",
-      /tidal.com.*playlist/,
-    );
+    await expect(phone.locator("#music-play")).toBeDisabled();
     await control("go").click();
     await expect(tv.locator(".visual svg")).toBeVisible();
     await control("pause").click();

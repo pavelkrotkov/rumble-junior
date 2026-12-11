@@ -1,6 +1,7 @@
 # Music in the home studio
 
-**Wireless gym setup:** Open **/tv** on the basement display and **/remote** on the iPhone. The phone controls lessons and opens the official TIDAL playlist. Each exercise now has its own looping movement demonstration. [Setup and playback controls](wireless.md).
+**For the basement TV and direct iPhone music controls**, use the iMac launcher and mirror its studio window to the TV. [iMac setup and TV audio](imac.md).
+
 
 Open the lesson's playlist link in the official TIDAL player or use a family playlist. Start it before starting the workout. Set TIDAL low enough to hear Dad speaking normally. The included local diagrams are silent. Pause or lower music yourself for a narrated coach segment and restore the level after practice. The workout works with music off.
 

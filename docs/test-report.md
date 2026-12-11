@@ -1,6 +1,5 @@
 # Verification · 11 December 2026
 
-**Wireless gym setup:** Open **/tv** on the basement display and **/remote** on the iPhone. The phone controls lessons and opens the official TIDAL playlist. Each exercise now has its own looping movement demonstration. [Setup and playback controls](wireless.md).
 
 | Command or check | Observed result |
 |---|---|
@@ -20,3 +19,7 @@ Remaining field checks are a supervised child's trial, the actual TV/remote and 
 ## Wireless and persona-review revision
 
 Sixteen unit/validation tests and eight integration tests now cover the 64 animation sequences, links-only manifest, TV/phone pairing, reconnect, remote settings, pause and animated resume, exercise navigation, parent coaching context, note entry and saving. The phone-sized browser test uses a second independent browser context. See [persona findings and changes](parent-child-review.md) and [wireless setup](wireless.md). Actual Samsung/iPhone behavior and the household audio route still require a physical trial.
+
+## iMac studio distribution
+
+On the development Mac, curriculum validation, lint, production build, 16 unit tests and 10 Playwright tests passed. The production dependency audit reported zero vulnerabilities. A local media fixture exercised Play, Pause and resume through the player controls. A paired browser exercised music commands and exercise navigation independently. The native monitor identified the MacBook’s internal speakers as ineligible. Intel and Apple silicon executables are included. The Intel binaries were inspected but could not run on this development machine. The iMac launch, signed-in TIDAL playback and basement TV routing need an on-device check.

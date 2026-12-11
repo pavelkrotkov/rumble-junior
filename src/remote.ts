@@ -1,3 +1,4 @@
+import { connectMusic, type MusicStatus } from "./tvMusic";
 type Field = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 type Item = {
   key: string;
@@ -16,6 +17,7 @@ type Snapshot = {
   cue: string;
   items: Item[];
   playlist: string;
+  music: MusicStatus;
 };
 const socketURL = location.origin.replace(/^http/, "ws") + "/studio-pair";
 function fieldKey(field: Field) {
@@ -40,6 +42,7 @@ export function enableDisplay(
   let socket: WebSocket,
     previous = "",
     stopped = false;
+  const music = connectMusic();
   const items = () => {
     const controls = new Map<string, { element: HTMLElement; item: Item }>();
     for (const element of root.querySelectorAll<HTMLElement>(
@@ -99,6 +102,7 @@ export function enableDisplay(
         time: root.querySelector("#time")?.textContent || "",
         cue: root.querySelector("#cue")?.textContent || i.coaching,
         playlist: i.playlist,
+        music: music.state(),
         items: [...items().values()].map((v) => v.item),
       };
     const payload = JSON.stringify(state);
@@ -119,6 +123,12 @@ export function enableDisplay(
         return;
       }
       if (m.type !== "control" || m.context !== info().context) return;
+      if (m.key === "music-play" || m.key === "music-pause") {
+        void music
+          .command(m.key === "music-play" ? "play" : "pause", info().playlist)
+          .then(publish);
+        return;
+      }
       const control = items().get(m.key);
       if (!control) return;
       const f = control.element;
@@ -158,7 +168,7 @@ export function enableDisplay(
 }
 export function phone(root: HTMLElement) {
   root.innerHTML =
-    '<section class="shell handset"><small>RUMBLE JUNIOR</small><h1>Studio remote</h1><form id="pair-form"><label>Code on TV <input maxlength="8" required autocomplete="off" autocapitalize="characters" id="pair-code"></label><button>Pair</button></form><p id="connection" role="status"></p><div id="remote-panel" hidden><small id="remote-station"></small><h2 id="remote-heading"></h2><strong id="remote-time"></strong><p id="remote-cue"></p><p id="remote-next"></p><p><a id="soundtrack" target="_blank" rel="noopener">Open playlist in TIDAL ↗</a></p><div id="remote-controls"></div></div></section>';
+    '<section class="shell handset"><small>RUMBLE JUNIOR</small><h1>Studio remote</h1><form id="pair-form"><label>Code on TV <input maxlength="8" required autocomplete="off" autocapitalize="characters" id="pair-code"></label><button>Pair</button></form><p id="connection" role="status"></p><div id="remote-panel" hidden><small id="remote-station"></small><h2 id="remote-heading"></h2><strong id="remote-time"></strong><p id="remote-cue"></p><p id="remote-next"></p><fieldset><legend>TIDAL · TV speakers</legend><button id="music-play">Play music</button><button id="music-pause">Pause music</button><small id="music-status" role="status"></small></fieldset><div id="remote-controls"></div></div></section>';
   const get = (id: string) => document.getElementById(id)!;
   const field = get("pair-code") as HTMLInputElement;
   field.value = (
@@ -174,6 +184,8 @@ export function phone(root: HTMLElement) {
     if (ws?.readyState === WebSocket.OPEN)
       ws.send(JSON.stringify({ type: "control", context, key, title, value }));
   };
+  for (const key of ["music-play", "music-pause"])
+    get(key).onclick = () => post(key, key);
   function render(s: Snapshot) {
     get("remote-panel").hidden = false;
     get("remote-heading").textContent = s.heading;
@@ -181,10 +193,10 @@ export function phone(root: HTMLElement) {
     get("remote-next").textContent = s.next;
     get("remote-time").textContent = s.time;
     get("remote-cue").textContent = s.cue;
-    const link = get("soundtrack") as HTMLAnchorElement;
-    link.href = /^https:\/\/tidal\.com\//.test(s.playlist)
-      ? s.playlist
-      : "https://tidal.com";
+    (get("music-play") as HTMLButtonElement).disabled = !s.music?.ready;
+    (get("music-pause") as HTMLButtonElement).disabled = !s.music?.available;
+    get("music-status").textContent =
+      s.music?.message || "Music player unavailable";
     const sig = JSON.stringify([s.context, s.items]);
     if (sig === version) return;
     version = sig;
