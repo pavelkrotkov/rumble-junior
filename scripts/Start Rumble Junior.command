@@ -6,6 +6,9 @@ if [[ ! -d '/Applications/Google Chrome.app' ]]; then
   read '?Press Return to close.'
   exit 1
 fi
+if [[ -f "$PWD/tv-address.txt" ]]; then
+  export RJ_TV_IP="$(<"$PWD/tv-address.txt")"
+fi
 arch_name="$(uname -m)"
 export RJ_OUTPUT_MONITOR="$PWD/runtime/output-$arch_name"
 if [[ ! -x "$PWD/runtime/node-$arch_name" ]]; then

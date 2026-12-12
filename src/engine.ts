@@ -12,6 +12,9 @@ export interface Step {
     exercise?: string;
   }[];
 }
+export function copyStep(step: Step): Step {
+  return { ...step, substeps: step.substeps?.map((part) => ({ ...part })) };
+}
 export class Clock {
   steps: Step[];
   index = 0;
@@ -23,7 +26,7 @@ export class Clock {
     steps: Step[],
     now: () => number = () => performance.now() / 1000,
   ) {
-    this.steps = structuredClone(steps);
+    this.steps = steps.map(copyStep);
     this.now = now;
   }
   get current() {
@@ -50,7 +53,8 @@ export class Clock {
       time -= part.seconds;
       if (time < 0) return part;
     }
-    return this.current?.substeps?.at(-1);
+    const parts = this.current?.substeps;
+    return parts?.[parts.length - 1];
   }
   get cue() {
     return this.substep?.cue ?? this.current?.cue;

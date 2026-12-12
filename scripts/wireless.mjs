@@ -10,6 +10,19 @@ export function attachWireless(httpServer) {
   };
   httpServer?.on("upgrade", (req, socket, head) => {
     if (req.url !== "/studio-pair") return;
+    // Installed TV widgets use a local file origin. Only the configured TV
+    // may open the display connection from that origin.
+    const tv = process.env.RJ_TV_IP;
+    const widget =
+      tv &&
+      socket.remoteAddress?.replace(/^::ffff:/, "") === tv &&
+      ["null", "file://"].includes(req.headers.origin);
+    if (widget) {
+      ws.handleUpgrade(req, socket, head, (client) =>
+        ws.emit("connection", client, true),
+      );
+      return;
+    }
     let origin;
     try {
       origin = new URL(req.headers.origin);
@@ -25,7 +38,7 @@ export function attachWireless(httpServer) {
       ws.emit("connection", client),
     );
   });
-  ws.on("connection", (client) => {
+  ws.on("connection", (client, displayOnly = false) => {
     let room, role;
     client.on("message", (data) => {
       let msg;
@@ -44,7 +57,7 @@ export function attachWireless(httpServer) {
         send(client, { type: "pair", code });
         return;
       }
-      if (!role && msg.type === "join") {
+      if (!displayOnly && !role && msg.type === "join") {
         room = rooms.get(msg.code);
         if (!room) {
           send(client, { type: "unavailable" });

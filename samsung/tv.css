@@ -1,0 +1,50 @@
+/* 1920-wide TV viewport. Chromium 76 lacks flex gap, clamp and aspect-ratio. */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 5px solid #ffae77;
+  outline-offset: 4px;
+}
+nav button,
+.weekbar button,
+article button,
+.ribbon strong {
+  margin-right: 12px;
+}
+[data-action="full"] {
+  display: none;
+}
+.dial {
+  height: 23vw;
+}
+.video .dial {
+  height: 17vw;
+}
+.visual video {
+  height: auto;
+}
+h1 {
+  font-size: 6rem;
+}
+h2 {
+  font-size: 2.9vw;
+}
+.ribbon {
+  font-size: 1.4rem;
+}
+.arena h1 {
+  font-size: 6.5vw;
+}
+.arena p {
+  font-size: 2.15vw;
+}
+.dial strong {
+  font: bold 4.8vw/1.2 monospace;
+}
+.next {
+  font-size: 2rem;
+}
+a[target="_blank"] {
+  display: none;
+}

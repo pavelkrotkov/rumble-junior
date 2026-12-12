@@ -41,7 +41,16 @@ export const lessons = Object.values(
 export const exercise = Object.fromEntries(exercises.map((e) => [e.id, e]));
 export const skill = Object.fromEntries(techniques.map((s) => [s.id, s]));
 export const film: Record<string, Film> = Object.fromEntries(
-  films.map((v) => [v.id, v]),
+  films.map((v) => [
+    v.id,
+    typeof document !== "undefined" && document.body.dataset.studio
+      ? {
+          ...v,
+          src: v.src.replace(/^\//, "./"),
+          fallback: v.fallback.replace(/^\//, "./"),
+        }
+      : v,
+  ]),
 );
 export const music: Record<string, { playlistUrl: string; title: string }> =
   catalog;

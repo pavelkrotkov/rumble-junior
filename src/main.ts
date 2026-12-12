@@ -1,8 +1,9 @@
 import "./style.css";
+import { tvKeys } from "./tizen";
 import { movement } from "./movement";
 import { enableDisplay, phone } from "./remote";
 import { readHistory, saveResult } from "./progress";
-import { Clock, type Step } from "./engine";
+import { Clock, copyStep, type Step } from "./engine";
 import { lessons, exercise, skill, film, music, type Lesson } from "./data";
 import { playFilm, type Controls } from "./media";
 const root = document.querySelector<HTMLElement>("#app")!;
@@ -75,7 +76,7 @@ function library() {
     rows = lessons.filter((l) => l.week === week);
   root.innerHTML =
     header() +
-    '<section class="shell"><div class="hero"><div><small>12 WEEKS &nbsp; / &nbsp; 24 LESSONS</small><h1>Home studio<span>.</span></h1><p>Choose a session to train together.</p></div><div class="hero-art"><img src="/cards/bag.svg" alt=""></div></div><div class="weekbar" aria-label="Choose week">' +
+    '<section class="shell"><div class="hero"><div><small>12 WEEKS &nbsp; / &nbsp; 24 LESSONS</small><h1>Home studio<span>.</span></h1><p>Choose a session to train together.</p></div><div class="hero-art"><img src="./cards/bag.svg" alt=""></div></div><div class="weekbar" aria-label="Choose week">' +
     Array.from({ length: 12 }, (_, i) =>
       button(
         "week-" + (i + 1),
@@ -161,6 +162,7 @@ function select(id: string) {
       allowed.add(k);
 }
 function coachOptions() {
+  if (document.body.dataset.studio) return "";
   const clips = Object.values(film).filter(
     (v) =>
       v.kind === "youtube" &&
@@ -364,7 +366,7 @@ function ready(k: string): boolean {
 }
 function prepare(): Step[] {
   return selected.segments.map((raw, i) => {
-    const s = structuredClone(raw);
+    const s = copyStep(raw);
     if (s.type === "bag" || s.type === "floor") {
       s.seconds = roundSec;
       s.substeps?.forEach((p) => (p.seconds *= roundSec / raw.seconds));
@@ -533,7 +535,7 @@ function draw() {
       ? ""
       : e
         ? movement(e.id, clock.offset)
-        : '<img src="' + "/cards/recovery.svg" + '" alt="">') +
+        : '<img src="' + "./cards/recovery.svg" + '" alt="">') +
     '</div><div class="dial"><small>REMAINING</small><strong id="time"></strong></div></div><div class="track"><div id="progress"></div></div><div class="next"><span>UP NEXT</span> ' +
     esc(upcomingMove()) +
     ' <small id="total"></small></div><nav>' +
@@ -832,14 +834,30 @@ function pairDisplay() {
       const tag = document.getElementById("pair-display");
       if (tag)
         tag.textContent = code
-          ? "iPhone · " + location.host + "/remote · " + code
+          ? "iPhone · " +
+            (document.body.dataset.studio || location.host) +
+            "/remote · " +
+            code
           : "Connecting…";
     },
   );
 }
 if (location.pathname.replace(/\/$/, "") === "/remote") phone(root);
 else {
+  if (document.body.dataset.studio)
+    tvKeys(
+      () => view,
+      () => {
+        if (view === "workout") clock.pause();
+        library();
+      },
+      toggle,
+    );
   setInterval(update, 100);
   library();
-  if (location.pathname.replace(/\/$/, "") === "/tv") pairDisplay();
+  if (
+    document.body.dataset.studio ||
+    location.pathname.replace(/\/$/, "") === "/tv"
+  )
+    pairDisplay();
 }

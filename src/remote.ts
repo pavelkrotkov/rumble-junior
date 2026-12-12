@@ -19,7 +19,10 @@ type Snapshot = {
   playlist: string;
   music: MusicStatus;
 };
-const socketURL = location.origin.replace(/^http/, "ws") + "/studio-pair";
+const studioHost = document.body.dataset.studio;
+const socketURL = studioHost
+  ? "ws://" + studioHost + "/studio-pair"
+  : location.origin.replace(/^http/, "ws") + "/studio-pair";
 function fieldKey(field: Field) {
   return field.dataset.skill
     ? "skill-" + field.dataset.skill

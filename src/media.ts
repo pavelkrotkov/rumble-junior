@@ -13,7 +13,7 @@ export function playFilm(
   end: () => void,
 ): Controls {
   const fail = () => {
-    host.replaceChildren();
+    host.textContent = "";
     const image = document.createElement("img");
     image.src = v.fallback;
     image.alt = "Practice station diagram";
